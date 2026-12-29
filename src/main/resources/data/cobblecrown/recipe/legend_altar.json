@@ -1,0 +1,86 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    "abcde",
+    "fXPYg",
+    "hPSPi",
+    "jqZrk",
+    "lmnop"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "X": {
+      "item": "cobblecrown:tectonic_legendary_core"
+    },
+    "Y": {
+      "item": "cobblecrown:abyssal_legendary_core"
+    },
+    "Z": {
+      "item": "cobblecrown:astral_legendary_core"
+    },
+    "a": {
+      "item": "cobblemon:fire_gem_block"
+    },
+    "b": {
+      "item": "cobblemon:ground_gem_block"
+    },
+    "c": {
+      "item": "cobblemon:rock_gem_block"
+    },
+    "d": {
+      "item": "cobblemon:electric_gem_block"
+    },
+    "e": {
+      "item": "cobblemon:bug_gem_block"
+    },
+    "f": {
+      "item": "cobblemon:grass_gem_block"
+    },
+    "g": {
+      "item": "cobblemon:ice_gem_block"
+    },
+    "h": {
+      "item": "cobblemon:water_gem_block"
+    },
+    "i": {
+      "item": "cobblemon:flying_gem_block"
+    },
+    "j": {
+      "item": "cobblemon:dragon_gem_block"
+    },
+    "k": {
+      "item": "cobblemon:poison_gem_block"
+    },
+    "l": {
+      "item": "cobblemon:ghost_gem_block"
+    },
+    "m": {
+      "item": "cobblemon:psychic_gem_block"
+    },
+    "n": {
+      "item": "cobblemon:fairy_gem_block"
+    },
+    "o": {
+      "item": "cobblemon:normal_gem_block"
+    },
+    "p": {
+      "item": "cobblemon:steel_gem_block"
+    },
+    "q": {
+      "item": "cobblemon:dark_gem_block"
+    },
+    "r": {
+      "item": "cobblemon:fighting_gem_block"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:legend_altar"
+  }
+}

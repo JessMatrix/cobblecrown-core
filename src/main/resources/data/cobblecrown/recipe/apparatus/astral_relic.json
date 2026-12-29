@@ -1,0 +1,38 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "pedestalItems": [
+    {
+      "item": "cobblecrown:essence_ender_guardian"
+    },
+    {
+      "item": "cobblecrown:essence_obsidilith"
+    },
+    {
+      "item": "cobblecrown:essence_lich"
+    },
+    {
+      "item": "cobblecrown:essence_wilden_boss"
+    },
+    {
+      "item": "irons_spellbooks:energized_core"
+    },
+    {
+      "item": "irons_spellbooks:ender_rune"
+    },
+    {
+      "item": "ars_nouveau:manipulation_essence"
+    },
+    {
+      "item": "ars_nouveau:air_essence"
+    }
+  ],
+  "reagent": {
+    "item": "cobblecrown:unattuned_relic"
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:attuned_astral_relic"
+  },
+  "sourceCost": 10000
+}

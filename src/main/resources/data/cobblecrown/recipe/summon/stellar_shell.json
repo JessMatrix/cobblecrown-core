@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:shiny_stone"
+    },
+    "A": {
+      "item": "minecraft:prismarine_crystals"
+    },
+    "C": {
+      "item": "cobblecrown:astral_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:normal_gem"
+    },
+    "H": {
+      "item": "cobblemon:normal_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:arcane_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:stellar_shell"
+  }
+}

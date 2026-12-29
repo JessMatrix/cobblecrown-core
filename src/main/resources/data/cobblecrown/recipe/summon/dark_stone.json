@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:dragon_scale"
+    },
+    "A": {
+      "item": "minecraft:lightning_rod"
+    },
+    "C": {
+      "item": "cobblecrown:tectonic_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:dragon_gem"
+    },
+    "H": {
+      "item": "cobblemon:electric_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:lightning_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:dark_stone"
+  }
+}

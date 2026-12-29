@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:dragon_scale"
+    },
+    "A": {
+      "item": "minecraft:fire_charge"
+    },
+    "C": {
+      "item": "cobblecrown:tectonic_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:dragon_gem"
+    },
+    "H": {
+      "item": "cobblemon:fire_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:holy_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:light_stone"
+  }
+}

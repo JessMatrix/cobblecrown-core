@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:fairy_feather"
+    },
+    "A": {
+      "item": "create:precision_mechanism"
+    },
+    "C": {
+      "item": "cobblecrown:tectonic_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:steel_gem"
+    },
+    "H": {
+      "item": "cobblemon:fairy_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:holy_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:soul_heart"
+  }
+}

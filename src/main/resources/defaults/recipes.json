@@ -1,0 +1,28 @@
+// Removed recipes and removed loot. Recipe conversions are in kubejs/server_scripts.
+// Reload with /cobblecrown reload unless a note says restart. Lines starting with // are comments.
+// Delete a setting to go back to its default. Delete the file to get a fresh copy.
+{
+  // Every recipe that makes one of these is removed, except recipes from this mod. Run /reload after changing this.
+  "removed_outputs": [
+    "minecraft:elytra", "cataclysm:ignitium_elytra_chestplate", "cataclysm_spellbooks:ignis_chestplate_elytra",
+    "cataclysm_spellbooks:cursium_mage_elytra", "ars_nouveau:ritual_flight", "ars_nouveau:glyph_glide",
+    "ars_nouveau:thread_gliding", "ars_nouveau:belt_of_levitation",
+    "bosses_of_mass_destruction:levitation_block"
+  ],
+
+  // Never found in chests, mob drops, fishing or other loot. Breaking a placed block still returns it.
+  "removed_loot": [
+    "minecraft:elytra", "cataclysm:ignitium_elytra_chestplate", "cataclysm_spellbooks:ignis_chestplate_elytra",
+    "cataclysm_spellbooks:cursium_mage_elytra", "ars_nouveau:ritual_flight", "ars_nouveau:glyph_glide",
+    "ars_nouveau:thread_gliding", "ars_nouveau:belt_of_levitation",
+    "bosses_of_mass_destruction:levitation_block", "cobblemon:master_ball"
+  ],
+
+  // Hidden in JEI.
+  "hidden_in_jei": [
+    "minecraft:elytra", "cataclysm:ignitium_elytra_chestplate", "cataclysm_spellbooks:ignis_chestplate_elytra",
+    "cataclysm_spellbooks:cursium_mage_elytra", "ars_nouveau:ritual_flight", "ars_nouveau:glyph_glide",
+    "ars_nouveau:thread_gliding", "ars_nouveau:belt_of_levitation",
+    "bosses_of_mass_destruction:levitation_block"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cobblecrown:item/fairy_spirit_stone"
+  }
+}

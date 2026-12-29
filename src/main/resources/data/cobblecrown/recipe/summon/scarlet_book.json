@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:dragon_scale"
+    },
+    "A": {
+      "item": "minecraft:bone_block"
+    },
+    "C": {
+      "item": "cobblecrown:tectonic_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:fighting_gem"
+    },
+    "H": {
+      "item": "cobblemon:dragon_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:fire_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:scarlet_book"
+  }
+}

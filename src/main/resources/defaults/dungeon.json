@@ -1,0 +1,10 @@
+// Dungeon gates and the dungeons behind them.
+// Reload with /cobblecrown reload unless a note says restart. Lines starting with // are comments.
+// Delete a setting to go back to its default. Delete the file to get a fresh copy.
+{
+  // How long a gate and its dungeon stay open, counted from the moment the gate rises.
+  "minutes": 60,
+
+  // The dungeon also closes when everybody inside has been offline for this many minutes.
+  "offline_minutes": 5
+}

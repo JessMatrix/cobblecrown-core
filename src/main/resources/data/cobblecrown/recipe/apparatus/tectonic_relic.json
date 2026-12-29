@@ -1,0 +1,38 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "pedestalItems": [
+    {
+      "item": "cobblecrown:essence_ignis"
+    },
+    {
+      "item": "cobblecrown:essence_netherite_monstrosity"
+    },
+    {
+      "item": "cobblecrown:essence_gauntlet"
+    },
+    {
+      "item": "cobblecrown:essence_fire_boss"
+    },
+    {
+      "item": "irons_spellbooks:cinder_essence"
+    },
+    {
+      "item": "irons_spellbooks:fire_rune"
+    },
+    {
+      "item": "ars_nouveau:fire_essence"
+    },
+    {
+      "item": "ars_nouveau:earth_essence"
+    }
+  ],
+  "reagent": {
+    "item": "cobblecrown:unattuned_relic"
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:attuned_tectonic_relic"
+  },
+  "sourceCost": 10000
+}

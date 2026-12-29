@@ -1,0 +1,1 @@
+{"textures":{"door":"cobblecrown:block/gate_door","particle":"minecraft:block/dark_oak_planks"},"elements":[{"from":[0,0,4],"to":[16,16,12],"faces":{"north":{"uv":[1.7777777777777777,13.866666666666667,3.5555555555555554,14.933333333333334],"texture":"#door"},"south":{"uv":[3.5555555555555554,13.866666666666667,1.7777777777777777,14.933333333333334],"texture":"#door"}}}]}

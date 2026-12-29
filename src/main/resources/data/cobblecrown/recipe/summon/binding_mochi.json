@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:dusk_stone"
+    },
+    "A": {
+      "item": "cobblemon:poison_barb"
+    },
+    "C": {
+      "item": "cobblecrown:astral_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:poison_gem"
+    },
+    "H": {
+      "item": "cobblemon:ghost_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:blood_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:binding_mochi"
+  }
+}

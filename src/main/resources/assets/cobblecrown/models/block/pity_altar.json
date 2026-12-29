@@ -1,0 +1,7 @@
+{
+  "parent": "cobblecrown:block/template_legend_altar",
+  "textures": {
+    "top": "cobblecrown:block/pity_altar_top",
+    "gold": "minecraft:block/amethyst_block"
+  }
+}

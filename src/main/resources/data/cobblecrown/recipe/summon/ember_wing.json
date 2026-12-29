@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:fire_stone"
+    },
+    "A": {
+      "item": "cobblemon:swift_feather"
+    },
+    "C": {
+      "item": "cobblecrown:tectonic_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:fire_gem"
+    },
+    "H": {
+      "item": "cobblemon:flying_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:cinder_essence"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:ember_wing"
+  }
+}

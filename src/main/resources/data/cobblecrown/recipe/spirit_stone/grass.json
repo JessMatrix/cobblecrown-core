@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "spirit_stone",
+  "pattern": [
+    " S ",
+    "SGS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "cobblecrown:grass_soul"
+    },
+    "G": {
+      "item": "cobblemon:grass_gem"
+    }
+  },
+  "result": {
+    "id": "cobblecrown:grass_spirit_stone",
+    "count": 1
+  }
+}

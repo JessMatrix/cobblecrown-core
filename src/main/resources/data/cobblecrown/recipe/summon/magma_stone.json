@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:heat_rock"
+    },
+    "A": {
+      "item": "cobblemon:metal_coat"
+    },
+    "C": {
+      "item": "cobblecrown:tectonic_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:fire_gem"
+    },
+    "H": {
+      "item": "cobblemon:steel_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:fire_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:magma_stone"
+  }
+}

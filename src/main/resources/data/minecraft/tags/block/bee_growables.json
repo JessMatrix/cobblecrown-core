@@ -1,0 +1,17 @@
+{
+  "values": [],
+  "remove": [
+    {
+      "id": "#minecraft:crops",
+      "required": false
+    },
+    {
+      "id": "#cobblemon:crops",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:magebloom_crop",
+      "required": false
+    }
+  ]
+}

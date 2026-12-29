@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:dusk_stone"
+    },
+    "A": {
+      "item": "cobblemon:hard_stone"
+    },
+    "C": {
+      "item": "cobblecrown:tectonic_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:dark_gem"
+    },
+    "H": {
+      "item": "cobblemon:ground_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:protection_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:green_stake"
+  }
+}

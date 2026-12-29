@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PSP",
+    "SES",
+    "PSP"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "S": {
+      "item": "cobblecrown:dark_spirit_stone"
+    },
+    "E": {
+      "item": "cobblecrown:essence_dead_king"
+    }
+  },
+  "result": {
+    "id": "cobblemon:scroll_of_darkness",
+    "count": 1
+  }
+}

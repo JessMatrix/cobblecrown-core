@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:dusk_stone"
+    },
+    "A": {
+      "item": "cobblemon:swift_feather"
+    },
+    "C": {
+      "item": "cobblecrown:abyssal_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:dark_gem"
+    },
+    "H": {
+      "item": "cobblemon:flying_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:blood_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:malevolent_wing"
+  }
+}

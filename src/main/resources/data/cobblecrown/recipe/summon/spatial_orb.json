@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:mystic_water"
+    },
+    "A": {
+      "item": "minecraft:ender_pearl"
+    },
+    "C": {
+      "item": "cobblecrown:abyssal_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:water_gem"
+    },
+    "H": {
+      "item": "cobblemon:dragon_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:ender_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:spatial_orb"
+  }
+}

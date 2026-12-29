@@ -1,0 +1,76 @@
+// Crops that only grow when watered: one stage for each watered day.
+// Reload with /cobblecrown reload unless a note says restart. Lines starting with // are comments.
+// Delete a setting to go back to its default. Delete the file to get a fresh copy.
+{
+  // Turn off to give these crops their normal growth back.
+  "enabled": true,
+
+  // Bone meal does nothing to these crops.
+  "block_bone_meal": true,
+
+  // Pokemon walking over farmland do not trample it.
+  "pokemon_never_trample": true,
+
+  // Rain waters crops under open sky.
+  "rain_waters": true,
+
+  // Crops that need water.
+  "crops": [
+    "minecraft:wheat", "minecraft:carrots", "minecraft:potatoes", "minecraft:beetroots",
+    "minecraft:melon_stem", "minecraft:pumpkin_stem", "minecraft:torchflower_crop", "minecraft:pitcher_crop",
+    "farmersdelight:cabbages", "farmersdelight:onions", "farmersdelight:budding_tomatoes",
+    "farmersdelight:tomatoes", "farmersdelight:tomatoes_on_rope", "farmersdelight:rice",
+    "farmersdelight:rice_panicles", "supplementaries:flax", "supplementaries:rope_tomatoes",
+    "supplementaries:stick_tomatoes", "ars_nouveau:magebloom_crop", "cobblemon:revival_herb",
+    "cobblemon:vivichoke_seeds", "cobblemon:medicinal_leek", "cobblemon:hearty_grains", "cobblemon:red_mint",
+    "cobblemon:blue_mint", "cobblemon:cyan_mint", "cobblemon:pink_mint", "cobblemon:green_mint",
+    "cobblemon:white_mint", "cobblemon:electric_seed", "cobblemon:grassy_seed", "cobblemon:misty_seed",
+    "cobblemon:psychic_seed", "cobblemon:cheri_berry", "cobblemon:chesto_berry", "cobblemon:pecha_berry",
+    "cobblemon:rawst_berry", "cobblemon:aspear_berry", "cobblemon:oran_berry", "cobblemon:persim_berry",
+    "cobblemon:razz_berry", "cobblemon:bluk_berry", "cobblemon:nanab_berry", "cobblemon:wepear_berry",
+    "cobblemon:pinap_berry", "cobblemon:leppa_berry", "cobblemon:lum_berry", "cobblemon:figy_berry",
+    "cobblemon:wiki_berry", "cobblemon:mago_berry", "cobblemon:aguav_berry", "cobblemon:iapapa_berry",
+    "cobblemon:sitrus_berry", "cobblemon:touga_berry", "cobblemon:cornn_berry", "cobblemon:magost_berry",
+    "cobblemon:rabuta_berry", "cobblemon:nomel_berry", "cobblemon:enigma_berry", "cobblemon:pomeg_berry",
+    "cobblemon:kelpsy_berry", "cobblemon:qualot_berry", "cobblemon:hondew_berry", "cobblemon:grepa_berry",
+    "cobblemon:tamato_berry", "cobblemon:spelon_berry", "cobblemon:pamtre_berry", "cobblemon:watmel_berry",
+    "cobblemon:durin_berry", "cobblemon:belue_berry", "cobblemon:kee_berry", "cobblemon:maranga_berry",
+    "cobblemon:hopo_berry", "cobblemon:liechi_berry", "cobblemon:ganlon_berry", "cobblemon:salac_berry",
+    "cobblemon:petaya_berry", "cobblemon:apicot_berry", "cobblemon:lansat_berry", "cobblemon:starf_berry",
+    "cobblemon:micle_berry", "cobblemon:custap_berry", "cobblemon:jaboca_berry", "cobblemon:rowap_berry",
+    "cobblemon:babiri_berry", "cobblemon:charti_berry", "cobblemon:chilan_berry", "cobblemon:chople_berry",
+    "cobblemon:coba_berry", "cobblemon:colbur_berry", "cobblemon:haban_berry", "cobblemon:kasib_berry",
+    "cobblemon:kebia_berry", "cobblemon:occa_berry", "cobblemon:passho_berry", "cobblemon:payapa_berry",
+    "cobblemon:rindo_berry", "cobblemon:roseli_berry", "cobblemon:shuca_berry", "cobblemon:tanga_berry",
+    "cobblemon:wacan_berry", "cobblemon:yache_berry", "cobblemon:eggant_berry"
+  ],
+
+  // Blocks that dry out and get wet.
+  "soils": [
+    "minecraft:farmland", "farmersdelight:rich_soil_farmland"
+  ],
+
+  // Last growth stage of crops that cannot report it themselves. -1: always has more to do.
+  "last_age": {
+    "minecraft:pitcher_crop": 4,
+    "farmersdelight:rice": 3,
+    "minecraft:torchflower_crop": -1,
+    "minecraft:melon_stem": -1,
+    "minecraft:pumpkin_stem": -1,
+    "farmersdelight:budding_tomatoes": -1
+  },
+
+  // How far each can reaches: 0 is one block, 1 is 3x3, 2 is 5x5.
+  "can_radius": {
+    "copper": 0,
+    "iron": 1,
+    "diamond": 2
+  },
+
+  // Uses per fill. RESTART the game after changing this.
+  "can_uses": {
+    "copper": 32,
+    "iron": 64,
+    "diamond": 128
+  }
+}

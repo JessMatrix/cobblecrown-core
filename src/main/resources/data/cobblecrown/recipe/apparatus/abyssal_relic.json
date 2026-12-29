@@ -1,0 +1,38 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "pedestalItems": [
+    {
+      "item": "cobblecrown:essence_the_leviathan"
+    },
+    {
+      "item": "cobblecrown:essence_scylla"
+    },
+    {
+      "item": "cobblecrown:essence_frostmaw"
+    },
+    {
+      "item": "cobblecrown:essence_void_blossom"
+    },
+    {
+      "item": "irons_spellbooks:mithril_ingot"
+    },
+    {
+      "item": "irons_spellbooks:ice_rune"
+    },
+    {
+      "item": "ars_nouveau:water_essence"
+    },
+    {
+      "item": "ars_nouveau:abjuration_essence"
+    }
+  ],
+  "reagent": {
+    "item": "cobblecrown:unattuned_relic"
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:attuned_abyssal_relic"
+  },
+  "sourceCost": 10000
+}

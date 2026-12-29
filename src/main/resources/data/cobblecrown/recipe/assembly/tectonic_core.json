@@ -1,0 +1,80 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "cobblecrown:attuned_tectonic_relic"
+  },
+  "transitional_item": {
+    "id": "cobblecrown:incomplete_tectonic_core"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "id": "cobblecrown:tectonic_legendary_core"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "cobblecrown:incomplete_tectonic_core"
+        },
+        {
+          "type": "neoforge:single",
+          "fluid": "minecraft:lava",
+          "amount": 1000
+        }
+      ],
+      "results": [
+        {
+          "id": "cobblecrown:incomplete_tectonic_core"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "cobblecrown:incomplete_tectonic_core"
+        },
+        {
+          "item": "create:sturdy_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "cobblecrown:incomplete_tectonic_core"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "cobblecrown:incomplete_tectonic_core"
+        },
+        {
+          "item": "cataclysm:ignitium_ingot"
+        }
+      ],
+      "results": [
+        {
+          "id": "cobblecrown:incomplete_tectonic_core"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "cobblecrown:incomplete_tectonic_core"
+        }
+      ],
+      "results": [
+        {
+          "id": "cobblecrown:incomplete_tectonic_core"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:metal_coat"
+    },
+    "A": {
+      "item": "create:precision_mechanism"
+    },
+    "C": {
+      "item": "cobblecrown:tectonic_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:steel_gem"
+    },
+    "H": {
+      "item": "cobblemon:dragon_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:cooldown_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:temporal_orb"
+  }
+}

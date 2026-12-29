@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:dusk_stone"
+    },
+    "A": {
+      "item": "cobblemon:leaf_stone"
+    },
+    "C": {
+      "item": "cobblecrown:astral_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:dark_gem"
+    },
+    "H": {
+      "item": "cobblemon:grass_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:nature_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:purple_stake"
+  }
+}

@@ -1,0 +1,36 @@
+// The Legendary Altar.
+// Reload with /cobblecrown reload unless a note says restart. Lines starting with // are comments.
+// Delete a setting to go back to its default. Delete the file to get a fresh copy.
+{
+  // Level of summoned legendaries.
+  "level": 70,
+
+  // Length of the ritual in ticks (20 = one second).
+  "ritual_ticks": 80,
+
+  // Seconds between the two clicks that pack up the altar.
+  "pack_up_seconds": 5,
+
+  // Summoned legendaries never despawn.
+  "legendaries_never_despawn": true,
+
+  // Tell everyone on the server when a legendary awakens.
+  "announce": true,
+
+  // Harmless lightning when a legendary awakens.
+  "lightning": true,
+
+  // Turn these off to ignore the "caught" or "when" rules in legends.json.
+  "require_caught": true,
+
+  "require_when": true,
+
+  // true: the summon item on the core is used up too. false: it is reusable, and only the offerings are used up.
+  "consume_summon_item": false,
+
+  // Sneak + right-click an unfinished altar to place all missing blocks at once.
+  "auto_build": true,
+
+  // false: building it that way is free.
+  "auto_build_needs_blocks": true
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PSP",
+    "SES",
+    "PSP"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "S": {
+      "item": "cobblecrown:water_spirit_stone"
+    },
+    "E": {
+      "item": "cobblecrown:essence_scylla"
+    }
+  },
+  "result": {
+    "id": "cobblemon:scroll_of_waters",
+    "count": 1
+  }
+}

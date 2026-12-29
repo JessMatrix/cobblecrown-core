@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "spirit_stone",
+  "pattern": [
+    " S ",
+    "SGS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "cobblecrown:poison_soul"
+    },
+    "G": {
+      "item": "cobblemon:poison_gem"
+    }
+  },
+  "result": {
+    "id": "cobblecrown:poison_spirit_stone",
+    "count": 1
+  }
+}

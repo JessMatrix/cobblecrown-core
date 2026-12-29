@@ -1,0 +1,227 @@
+// The badge trials: one for each type, and the Masters trial after them.
+// Reload with /cobblecrown reload unless a note says restart. Lines starting with // are comments.
+// Delete a setting to go back to its default. Delete the file to get a fresh copy.
+{
+  // Pokemon stop gaining experience at the level cap. It starts here, rises with every type badge, and the Masters Badge sets it to the last one.
+  "level_cap": true,
+  "first_cap": 16,
+  "cap_per_badge": 4,
+  "last_cap": 100,
+  // The level of the trials after the Masters Badge. Those can be entered together.
+  "rematch_level": 100,
+  // Boss dungeons only open for players with the Masters Badge.
+  "bosses_need_masters_badge": true,
+
+  // Real days, not Minecraft days: how long until the same trial can be done again, and until its chests open again. 0 for no wait.
+  "days_between_runs": 1,
+  "days_between_chests": 7,
+  // How often a player may lose a battle or die before they have to leave.
+  "attempts": 3,
+
+  // How big a trial is, from this level on. The keepers are this many levels below the trial, the warden is not.
+  // Every player has to beat a keeper of their own in every one of the keeper rooms. How many rooms of each kind there are is in dungeons.json.
+  // mobs is how many monsters come at once in the fights.
+  "keeper_levels_below": 2,
+  "stages": [
+    {"from": 1, "keeper_team": 2, "warden_team": 3, "mobs": 3, "chests": ["cobblecrown:chests/trial_early"]},
+    {"from": 36, "keeper_team": 3, "warden_team": 4, "mobs": 4, "chests": ["cobblecrown:chests/trial_middle"]},
+    {"from": 64, "keeper_team": 4, "warden_team": 5, "mobs": 5, "chests": ["cobblecrown:chests/trial_late"]},
+    {"from": 84, "keeper_team": 5, "warden_team": 6, "mobs": 6, "chests": ["cobblecrown:chests/trial_late", "cobblecrown:chests/vault"]}
+  ],
+  // Teams are put together from every Pokemon of the type that fits the level. Not from species with these labels, and not these species.
+  "excluded_labels": ["legendary", "mythical", "ultra_beast", "paradox", "restricted", "baby"],
+  "excluded_species": ["ditto", "smeargle", "unown", "wobbuffet", "wynaut", "cosmog", "cosmoem", "magikarp", "feebas", "shedinja", "kecleon"],
+
+  "trials": {
+    "normal": {
+      "name": "Trial of the Hearth",
+      "icon": "cobblecrown:normal_badge",
+      "about": "The first room the Builders dug was one to rest in.",
+      "cost": {"cobblecrown:normal_soul": 3, "minecraft:bread": 8, "minecraft:white_wool": 8},
+      "trial": {"type": "normal", "keepers": [{"name": "Odell", "greeting": "Farmers left out bread for the great ones once. Would you have?"}, {"name": "Merrin", "greeting": "Nothing here is special. That is the hard part."}, {"name": "Tansy", "greeting": "Show me what you do when nobody is impressed."}], "warden": {"name": "Warden Halloran", "greeting": "A plain heart is the rarest kind. Let me hear yours.", "beaten": "Plain, and true. Take the badge and eat something.", "wins": "You tried to be more than you are. Come back as yourself."}},
+      "theme": {"walls": ["minecraft:stone", "minecraft:packed_mud", "minecraft:andesite"], "floor": ["minecraft:packed_mud", "minecraft:coarse_dirt", "minecraft:stone"], "trim": "minecraft:oak_log", "light": "minecraft:ochre_froglight", "pit": "minecraft:packed_mud", "plants": ["minecraft:short_grass", "minecraft:brown_mushroom"], "hanging": ["minecraft:hanging_roots"], "runes": "sand", "crystal": "minecraft:calcite", "stream": "minecraft:water"},
+      "mobs": ["cobblecrown:crumb", "cobblecrown:crumb", "cobblecrown:patchhound", "cobblecrown:storykeeper", "cobblecrown:quiltwing"],
+      "elite": "cobblecrown:hearthhorn"
+    },
+    "fire": {
+      "name": "Trial of Embers",
+      "icon": "cobblecrown:fire_badge",
+      "about": "A fire that was asked to go out, and agreed.",
+      "cost": {"cobblecrown:fire_soul": 3, "minecraft:coal": 16, "minecraft:magma_cream": 2},
+      "trial": {"type": "fire", "keepers": [{"name": "Cinder", "greeting": "The king had a hearth too. His was never allowed to rest."}, {"name": "Ashlin", "greeting": "Careful. The floor remembers being hot."}, {"name": "Brand", "greeting": "A flame does not lie about what it wants."}], "warden": {"name": "Warden Ignace", "greeting": "Anyone can burn. Can you stop?", "beaten": "You let it die down when it was time. Good.", "wins": "You burned everything at once. So did he."}},
+      "theme": {"walls": ["minecraft:blackstone", "minecraft:smooth_basalt", "minecraft:netherrack", "minecraft:magma_block"], "floor": ["minecraft:blackstone", "minecraft:smooth_basalt"], "trim": "minecraft:polished_blackstone_bricks", "light": "minecraft:shroomlight", "pit": "minecraft:magma_block", "plants": ["minecraft:crimson_roots"], "hanging": ["minecraft:weeping_vines"], "runes": "ember", "crystal": "minecraft:crying_obsidian", "stream": "minecraft:lava"},
+      "mobs": ["cobblecrown:emberling", "cobblecrown:emberling", "cobblecrown:cinderhound", "cobblecrown:ashcaller", "cobblecrown:sootwing"],
+      "elite": "cobblecrown:slagbrute"
+    },
+    "water": {
+      "name": "Trial of Tides",
+      "icon": "cobblecrown:water_badge",
+      "about": "The water here comes in twice a day, although there is no sea.",
+      "cost": {"cobblecrown:water_soul": 3, "minecraft:kelp": 16, "minecraft:cod": 4},
+      "trial": {"type": "water", "keepers": [{"name": "Maren", "greeting": "We paid the sea every spring. It never once asked for more."}, {"name": "Lough", "greeting": "It finds its own way down. So will you."}, {"name": "Isla", "greeting": "Listen. That is not an echo, it is the tide."}], "warden": {"name": "Warden Pelagia", "greeting": "The sea took me in when the city would not. What do you give back?", "beaten": "You gave as much as you took. The tide will know you.", "wins": "You only took. The water notices that."}},
+      "theme": {"walls": ["minecraft:prismarine", "minecraft:stone", "minecraft:dark_prismarine"], "floor": ["minecraft:prismarine", "minecraft:stone"], "trim": "minecraft:dark_prismarine", "light": "minecraft:sea_lantern", "pit": "minecraft:dark_prismarine", "plants": ["minecraft:moss_carpet"], "hanging": ["minecraft:hanging_roots"], "runes": "sea", "crystal": "minecraft:prismarine_bricks", "stream": "minecraft:water"},
+      "mobs": ["cobblecrown:puddling", "cobblecrown:puddling", "cobblecrown:reefrunner", "cobblecrown:depthsinger", "cobblecrown:riptail"],
+      "elite": "cobblecrown:tidebreaker"
+    },
+    "grass": {
+      "name": "Trial of Roots",
+      "icon": "cobblecrown:grass_badge",
+      "about": "Nobody planted this, and nobody was asked to leave it alone.",
+      "cost": {"cobblecrown:grass_soul": 3, "minecraft:moss_block": 8, "minecraft:wheat_seeds": 16},
+      "trial": {"type": "grass", "keepers": [{"name": "Fern", "greeting": "When the land went thin, this cave stayed green. We never found out why."}, {"name": "Alder", "greeting": "Mind the seedlings. They were here first."}, {"name": "Briony", "greeting": "Some roots go further down than we ever dug."}], "warden": {"name": "Warden Sorrel", "greeting": "You cannot hurry a tree. I have watched people try.", "beaten": "You waited, and it grew. That is all there is to it.", "wins": "You pulled at it to make it taller. Go home and try again."}},
+      "theme": {"walls": ["minecraft:stone", "minecraft:moss_block", "minecraft:rooted_dirt"], "floor": ["minecraft:moss_block", "minecraft:stone"], "trim": "minecraft:stripped_oak_log", "light": "minecraft:verdant_froglight", "pit": "minecraft:moss_block", "plants": ["minecraft:moss_carpet", "minecraft:short_grass", "minecraft:fern"], "hanging": ["minecraft:hanging_roots", "minecraft:spore_blossom"], "runes": "wild", "crystal": "minecraft:oak_wood", "stream": "minecraft:water"},
+      "mobs": ["cobblecrown:sproutling", "cobblecrown:sproutling", "cobblecrown:briarcat", "cobblecrown:bloomwitch", "cobblecrown:pollenwing"],
+      "elite": "cobblecrown:rootback"
+    },
+    "electric": {
+      "name": "Trial of the Storm",
+      "icon": "cobblecrown:electric_badge",
+      "about": "The Builders caught one bolt of lightning here and then felt bad about it.",
+      "cost": {"cobblecrown:electric_soul": 3, "minecraft:copper_ingot": 12, "minecraft:redstone": 16},
+      "trial": {"type": "electric", "keepers": [{"name": "Galv", "greeting": "Your hair is standing up. That means it likes you."}, {"name": "Tessa", "greeting": "We only borrowed it. It leaves whenever it wants to."}, {"name": "Amper", "greeting": "Quick hands are nothing. Quick kindness, though."}], "warden": {"name": "Warden Voltaire", "greeting": "Power went through the king and stayed. What does it do in you?", "beaten": "Straight through and out again. Nothing kept. Perfect.", "wins": "You held on to it. Let go, or it will hold on to you."}},
+      "theme": {"walls": ["minecraft:deepslate", "minecraft:tuff", "minecraft:waxed_copper_block"], "floor": ["minecraft:tuff", "minecraft:deepslate"], "trim": "minecraft:waxed_cut_copper", "light": "minecraft:ochre_froglight", "pit": "minecraft:deepslate", "plants": [], "hanging": ["minecraft:hanging_roots"], "runes": "sand", "crystal": "minecraft:waxed_exposed_copper", "stream": ""},
+      "mobs": ["cobblecrown:sparkmite", "cobblecrown:sparkmite", "cobblecrown:voltrunner", "cobblecrown:coilmage", "cobblecrown:stormkite"],
+      "elite": "cobblecrown:dynamo_giant"
+    },
+    "ice": {
+      "name": "Trial of Winter",
+      "icon": "cobblecrown:ice_badge",
+      "about": "It snowed the day the king first drank from the land. Some of it is still here.",
+      "cost": {"cobblecrown:ice_soul": 3, "minecraft:snow_block": 8, "minecraft:ice": 8},
+      "trial": {"type": "ice", "keepers": [{"name": "Eira", "greeting": "Do not stand still too long. I did."}, {"name": "Frode", "greeting": "There was a prison in a place like this. The one inside was polite."}, {"name": "Neve", "greeting": "The ice keeps everything. Even the things you would rather it did not."}], "warden": {"name": "Warden Isolde", "greeting": "A cold heart and a calm one look the same from outside. Which is it?", "beaten": "Calm. I thought so. You may thaw now.", "wins": "Cold. That can change. Mine did."}},
+      "theme": {"walls": ["minecraft:snow_block", "minecraft:packed_ice", "minecraft:stone", "minecraft:blue_ice"], "floor": ["minecraft:snow_block"], "trim": "minecraft:polished_diorite", "light": "minecraft:pearlescent_froglight", "pit": "minecraft:blue_ice", "plants": ["minecraft:snow"], "hanging": ["minecraft:pointed_dripstone"], "runes": "frost", "crystal": "minecraft:blue_ice", "stream": ""},
+      "mobs": ["cobblecrown:icicle_imp", "cobblecrown:icicle_imp", "cobblecrown:frostprowler", "cobblecrown:rimeweaver", "cobblecrown:snowdrifter"],
+      "elite": "cobblecrown:glacier_brute"
+    },
+    "fighting": {
+      "name": "Trial of Fists",
+      "icon": "cobblecrown:fighting_badge",
+      "about": "Every step in here was worn down by somebody practising.",
+      "cost": {"cobblecrown:fighting_soul": 3, "minecraft:leather": 8, "minecraft:iron_ingot": 6},
+      "trial": {"type": "fighting", "keepers": [{"name": "Garrick", "greeting": "Bow first. No, lower."}, {"name": "Petra", "greeting": "My master carved the gate. She hit it once, to check. It held."}, {"name": "Bram", "greeting": "Winning is easy. Try stopping one blow early."}], "warden": {"name": "Warden Osric", "greeting": "I have beaten stronger people than you who had no reason to fight. What is yours?", "beaten": "A good reason and a good arm. In that order.", "wins": "Strong. But I still do not know what for."}},
+      "theme": {"walls": ["minecraft:granite", "minecraft:terracotta", "minecraft:stone"], "floor": ["minecraft:granite", "minecraft:coarse_dirt"], "trim": "minecraft:polished_granite", "light": "minecraft:ochre_froglight", "pit": "minecraft:terracotta", "plants": ["minecraft:dead_bush"], "hanging": ["minecraft:pointed_dripstone"], "runes": "crimson", "crystal": "minecraft:red_terracotta", "stream": ""},
+      "mobs": ["cobblecrown:brawlkin", "cobblecrown:brawlkin", "cobblecrown:swiftblade", "cobblecrown:chi_monk", "cobblecrown:warkite"],
+      "elite": "cobblecrown:oathbreaker"
+    },
+    "poison": {
+      "name": "Trial of the Cure",
+      "icon": "cobblecrown:poison_badge",
+      "about": "The same plant fills both bottles. The label is the test.",
+      "cost": {"cobblecrown:poison_soul": 3, "minecraft:spider_eye": 6, "minecraft:glass_bottle": 8},
+      "trial": {"type": "poison", "keepers": [{"name": "Belladonna", "greeting": "Drink? No? Clever. Sad, but clever."}, {"name": "Hem", "greeting": "It only hurts whoever is in a hurry."}, {"name": "Nightingale", "greeting": "I treated the king once. He asked for a stronger dose."}], "warden": {"name": "Warden Aconite", "greeting": "I can heal you or harm you with one leaf. So can you, with one word.", "beaten": "You read the label. Most people do not.", "wins": "Too much, too fast. Rest. It passes."}},
+      "theme": {"walls": ["minecraft:tuff", "minecraft:mud", "minecraft:moss_block", "minecraft:deepslate"], "floor": ["minecraft:mud", "minecraft:moss_block"], "trim": "minecraft:stripped_mangrove_log", "light": "minecraft:verdant_froglight", "pit": "minecraft:mud", "plants": ["minecraft:brown_mushroom", "minecraft:fern"], "hanging": ["minecraft:hanging_roots", "minecraft:cobweb"], "runes": "void", "crystal": "minecraft:amethyst_block", "stream": "minecraft:water"},
+      "mobs": ["cobblecrown:toxling", "cobblecrown:toxling", "cobblecrown:needletail", "cobblecrown:plague_warden", "cobblecrown:fumewing"],
+      "elite": "cobblecrown:vatback"
+    },
+    "ground": {
+      "name": "Trial of the Furrow",
+      "icon": "cobblecrown:ground_badge",
+      "about": "The land lay down here to rest, and the Builders worked around it.",
+      "cost": {"cobblecrown:ground_soul": 3, "minecraft:clay_ball": 16, "minecraft:potato": 8},
+      "trial": {"type": "ground", "keepers": [{"name": "Harrow", "greeting": "Put your hand flat on it. There. That is what he was drinking."}, {"name": "Marl", "greeting": "It is thinner than it used to be. You can hear it."}, {"name": "Clay", "greeting": "I shape it, it shapes me. We are about even."}], "warden": {"name": "Warden Demetra", "greeting": "The ground has carried you all your life. Has it ever sent a bill?", "beaten": "You walk lightly. It told me.", "wins": "You stamp. Come back when you have learned to step."}},
+      "theme": {"walls": ["minecraft:packed_mud", "minecraft:terracotta", "minecraft:dirt", "minecraft:brown_terracotta"], "floor": ["minecraft:packed_mud", "minecraft:coarse_dirt"], "trim": "minecraft:mud_bricks", "light": "minecraft:ochre_froglight", "pit": "minecraft:terracotta", "plants": ["minecraft:dead_bush"], "hanging": ["minecraft:hanging_roots"], "runes": "sand", "crystal": "minecraft:bone_block", "stream": ""},
+      "mobs": ["cobblecrown:mudling", "cobblecrown:mudling", "cobblecrown:burrowclaw", "cobblecrown:clay_priest", "cobblecrown:dust_djinn"],
+      "elite": "cobblecrown:dune_colossus"
+    },
+    "flying": {
+      "name": "Trial of the Open Sky",
+      "icon": "cobblecrown:flying_badge",
+      "about": "It is a cave. Somehow there is wind in it.",
+      "cost": {"cobblecrown:flying_soul": 3, "minecraft:feather": 16, "minecraft:string": 8},
+      "trial": {"type": "flying", "keepers": [{"name": "Wren", "greeting": "You flinched at the drop. That is fine. I still do."}, {"name": "Swift", "greeting": "They left at night. I heard the wings. I told nobody."}, {"name": "Alouette", "greeting": "The trick is to stop thinking about the floor."}], "warden": {"name": "Warden Zephyrine", "greeting": "I saw the great ones leave. I could have called out. Would you have?", "beaten": "You would have let them go. So did I. Thank you.", "wins": "You would have asked them to stay. I understand. But no."}},
+      "theme": {"walls": ["minecraft:calcite", "minecraft:diorite", "minecraft:stone"], "floor": ["minecraft:calcite", "minecraft:diorite"], "trim": "minecraft:quartz_pillar", "light": "minecraft:pearlescent_froglight", "pit": "minecraft:calcite", "plants": ["minecraft:short_grass"], "hanging": ["minecraft:pointed_dripstone"], "runes": "frost", "crystal": "minecraft:quartz_block", "stream": ""},
+      "mobs": ["cobblecrown:featherling", "cobblecrown:featherling", "cobblecrown:talonrunner", "cobblecrown:cloudcaller", "cobblecrown:skylance"],
+      "elite": "cobblecrown:galehorn"
+    },
+    "psychic": {
+      "name": "Trial of the Quiet Mind",
+      "icon": "cobblecrown:psychic_badge",
+      "about": "You will have the feeling that you have been here before. You have not.",
+      "cost": {"cobblecrown:psychic_soul": 3, "minecraft:amethyst_shard": 8, "minecraft:book": 3},
+      "trial": {"type": "psychic", "keepers": [{"name": "Orrin", "greeting": "You were going to say hello. Hello."}, {"name": "Lucida", "greeting": "Think of nothing. No, that is something."}, {"name": "Sable", "greeting": "The letters on the walls are alive, you know. They are listening to how you read."}], "warden": {"name": "Warden Anselm", "greeting": "The ritual cannot be fooled, and I am only a small copy of it. Go on, try.", "beaten": "You did not even try to trick me. That was the answer.", "wins": "I saw that coming. So did you, I think."}},
+      "theme": {"walls": ["minecraft:purpur_block", "minecraft:stone", "minecraft:amethyst_block"], "floor": ["minecraft:purpur_block", "minecraft:stone"], "trim": "minecraft:purpur_pillar", "light": "minecraft:pearlescent_froglight", "pit": "minecraft:amethyst_block", "plants": [], "hanging": ["minecraft:pointed_dripstone"], "runes": "void", "crystal": "minecraft:amethyst_block", "stream": ""},
+      "mobs": ["cobblecrown:thoughtling", "cobblecrown:thoughtling", "cobblecrown:dreamstalker", "cobblecrown:oracle", "cobblecrown:eyewing"],
+      "elite": "cobblecrown:mind_colossus"
+    },
+    "bug": {
+      "name": "Trial of Small Things",
+      "icon": "cobblecrown:bug_badge",
+      "about": "The Builders were proud of this hall. The ants had finished theirs first.",
+      "cost": {"cobblecrown:bug_soul": 3, "minecraft:honeycomb": 4, "minecraft:sugar": 8},
+      "trial": {"type": "bug", "keepers": [{"name": "Pip", "greeting": "Look where you put your feet. No, really look."}, {"name": "Chitty", "greeting": "One of them is nothing. I have never met just one."}, {"name": "Weevil", "greeting": "They came through the war without noticing it. I envy that."}], "warden": {"name": "Warden Mirabel", "greeting": "The king never once looked down. What did you step over on the way here?", "beaten": "You noticed them. They noticed that.", "wins": "You missed it. It was small, and it mattered."}},
+      "theme": {"walls": ["minecraft:rooted_dirt", "minecraft:mossy_cobblestone", "minecraft:stone"], "floor": ["minecraft:podzol", "minecraft:coarse_dirt", "minecraft:moss_block"], "trim": "minecraft:stripped_dark_oak_log", "light": "minecraft:verdant_froglight", "pit": "minecraft:mud", "plants": ["minecraft:fern", "minecraft:brown_mushroom", "minecraft:red_mushroom"], "hanging": ["minecraft:hanging_roots", "minecraft:cobweb"], "runes": "wild", "crystal": "minecraft:honeycomb_block", "stream": "minecraft:water"},
+      "mobs": ["cobblecrown:grubling", "cobblecrown:grubling", "cobblecrown:mantisblade", "cobblecrown:silkspinner", "cobblecrown:lanternfly"],
+      "elite": "cobblecrown:goliath_beetle"
+    },
+    "rock": {
+      "name": "Trial of Patience",
+      "icon": "cobblecrown:rock_badge",
+      "about": "It has been waiting for you, but it would have been fine without you too.",
+      "cost": {"cobblecrown:rock_soul": 3, "minecraft:cobblestone": 32, "minecraft:flint": 8},
+      "trial": {"type": "rock", "keepers": [{"name": "Slate", "greeting": "Sit. No? They never sit."}, {"name": "Cobb", "greeting": "I have been working on this wall for some time. Do not lean on it."}, {"name": "Garnet", "greeting": "The mountain did not say yes. It just did not say no."}], "warden": {"name": "Warden Petrosyan", "greeting": "They think our doors keep people out. They let the patient in. How long have you got?", "beaten": "Long enough. The stone says you may pass.", "wins": "You pushed. It does not move for that."}},
+      "theme": {"walls": ["minecraft:stone", "minecraft:andesite", "minecraft:cobblestone", "minecraft:tuff"], "floor": ["minecraft:stone", "minecraft:andesite"], "trim": "minecraft:polished_andesite", "light": "minecraft:ochre_froglight", "pit": "minecraft:deepslate", "plants": ["minecraft:moss_carpet"], "hanging": ["minecraft:pointed_dripstone"], "runes": "deep", "crystal": "minecraft:raw_copper_block", "stream": "minecraft:water"},
+      "mobs": ["cobblecrown:pebblekin", "cobblecrown:pebblekin", "cobblecrown:shardhound", "cobblecrown:runestone", "cobblecrown:geode_drifter"],
+      "elite": "cobblecrown:cragback"
+    },
+    "ghost": {
+      "name": "Trial of the Unforgotten",
+      "icon": "cobblecrown:ghost_badge",
+      "about": "The Builders left one chair empty at every meal down here.",
+      "cost": {"cobblecrown:ghost_soul": 3, "minecraft:candle": 4, "minecraft:soul_sand": 8},
+      "trial": {"type": "ghost", "keepers": [{"name": "Mourna", "greeting": "Do not mind me. I only came back for my coat."}, {"name": "Vesper", "greeting": "There were more of us. Say hello to them too, please."}, {"name": "Hollow", "greeting": "Cold? That is just somebody walking past."}], "warden": {"name": "Warden Elegy", "greeting": "He was so afraid of this that he drank a country dry. Are you afraid?", "beaten": "A little, and you came anyway. That is the right amount.", "wins": "Too afraid to look at me. It is all right. Come again."}},
+      "theme": {"walls": ["minecraft:deepslate", "minecraft:soul_soil", "minecraft:tuff", "minecraft:bone_block"], "floor": ["minecraft:soul_soil", "minecraft:deepslate"], "trim": "minecraft:deepslate_bricks", "light": "minecraft:verdant_froglight", "pit": "minecraft:soul_soil", "plants": ["minecraft:brown_mushroom"], "hanging": ["minecraft:cobweb"], "runes": "deep", "crystal": "minecraft:bone_block", "stream": ""},
+      "mobs": ["cobblecrown:candlekin", "cobblecrown:candlekin", "cobblecrown:shadehound", "cobblecrown:mourner", "cobblecrown:lantern_soul"],
+      "elite": "cobblecrown:grave_knight"
+    },
+    "dragon": {
+      "name": "Trial of the Old Blood",
+      "icon": "cobblecrown:dragon_badge",
+      "about": "Something enormous slept here once and left politely.",
+      "cost": {"cobblecrown:dragon_soul": 3, "minecraft:gold_ingot": 6, "minecraft:emerald": 4},
+      "trial": {"type": "dragon", "keepers": [{"name": "Drake", "greeting": "You are standing in a footprint."}, {"name": "Sigrun", "greeting": "They never bowed to him. That is what he could not forgive."}, {"name": "Emrys", "greeting": "Children used to look for them in the fields. Some found them."}], "warden": {"name": "Warden Fafnir", "greeting": "A dragon gives its trust once. What did you do with the last thing you were given once?", "beaten": "You kept it. Then I can give you this.", "wins": "You lost it, and did not say so. Tell me next time."}},
+      "theme": {"walls": ["minecraft:blackstone", "minecraft:deepslate", "minecraft:obsidian"], "floor": ["minecraft:deepslate", "minecraft:blackstone"], "trim": "minecraft:polished_blackstone", "light": "minecraft:pearlescent_froglight", "pit": "minecraft:obsidian", "plants": ["minecraft:crimson_roots"], "hanging": ["minecraft:pointed_dripstone"], "runes": "void", "crystal": "minecraft:gilded_blackstone", "stream": "minecraft:lava"},
+      "mobs": ["cobblecrown:hatchling", "cobblecrown:hatchling", "cobblecrown:scaleprowler", "cobblecrown:wyrmsage", "cobblecrown:skydrake"],
+      "elite": "cobblecrown:drakelord"
+    },
+    "dark": {
+      "name": "Trial of the Unlit Room",
+      "icon": "cobblecrown:dark_badge",
+      "about": "The Builders took the lamps out last. They wanted to be sure.",
+      "cost": {"cobblecrown:dark_soul": 3, "minecraft:ink_sac": 8, "minecraft:coal": 16},
+      "trial": {"type": "dark", "keepers": [{"name": "Umber", "greeting": "I did not see you come in. That was a joke."}, {"name": "Noctis", "greeting": "Everyone is kind in the light."}, {"name": "Raven", "greeting": "The king sent people here in his place. The room knew every one of them."}], "warden": {"name": "Warden Tenebrae", "greeting": "Nobody is watching, and nobody will ever know. What do you do?", "beaten": "The same as before. Then you do not need the light.", "wins": "You looked over your shoulder first. That tells me enough."}},
+      "theme": {"walls": ["minecraft:blackstone", "minecraft:deepslate", "minecraft:coal_block"], "floor": ["minecraft:deepslate", "minecraft:blackstone"], "trim": "minecraft:polished_deepslate", "light": "minecraft:verdant_froglight", "pit": "minecraft:blackstone", "plants": ["minecraft:wither_rose"], "hanging": ["minecraft:cobweb"], "runes": "crimson", "crystal": "minecraft:obsidian", "stream": ""},
+      "mobs": ["cobblecrown:gloomling", "cobblecrown:gloomling", "cobblecrown:nightprowler", "cobblecrown:hexer", "cobblecrown:duskcrow"],
+      "elite": "cobblecrown:duskmaw"
+    },
+    "steel": {
+      "name": "Trial of the Anvil",
+      "icon": "cobblecrown:steel_badge",
+      "about": "The Smith gave the Builders these tools. They are still warm.",
+      "cost": {"cobblecrown:steel_soul": 3, "minecraft:iron_ingot": 12, "minecraft:chain": 4},
+      "trial": {"type": "steel", "keepers": [{"name": "Rivet", "greeting": "Most of what we made got up and left. This stayed."}, {"name": "Tamsin", "greeting": "He made a clasp for a book once. He measured it very carefully."}, {"name": "Ingot", "greeting": "Hot, then cold, then hot again. It is the cold that does it."}], "warden": {"name": "Warden Ferrant", "greeting": "Iron takes the shape it is given. Who gave you yours?", "beaten": "You bent, and you came back straight. Good steel.", "wins": "Brittle. That is not an insult, it is a temperature."}},
+      "theme": {"walls": ["minecraft:deepslate", "minecraft:iron_ore", "minecraft:tuff", "minecraft:raw_iron_block"], "floor": ["minecraft:deepslate", "minecraft:tuff"], "trim": "minecraft:iron_block", "light": "minecraft:ochre_froglight", "pit": "minecraft:deepslate", "plants": [], "hanging": ["minecraft:chain"], "runes": "deep", "crystal": "minecraft:raw_iron_block", "stream": "minecraft:lava"},
+      "mobs": ["cobblecrown:cogling", "cobblecrown:cogling", "cobblecrown:gearhound", "cobblecrown:magnetarch", "cobblecrown:bladewing"],
+      "elite": "cobblecrown:ironclad"
+    },
+    "fairy": {
+      "name": "Trial of the Promise",
+      "icon": "cobblecrown:fairy_badge",
+      "about": "You are asked for your word at the door. It is still there when you leave.",
+      "cost": {"cobblecrown:fairy_soul": 3, "minecraft:pink_petals": 8, "minecraft:cookie": 8},
+      "trial": {"type": "fairy", "keepers": [{"name": "Posy", "greeting": "Be careful what you promise in here. It counts."}, {"name": "Lark", "greeting": "They did leave a way back. That is a promise too, is it not?"}, {"name": "Dew", "greeting": "You may be polite to the mushrooms. It helps."}], "warden": {"name": "Warden Oriel", "greeting": "The ones who left each gave a piece of themselves away. It had no power at all. Why did they?", "beaten": "Because they hoped. Yes. You may carry some of it.", "wins": "You said power. It is always power, with people."}},
+      "theme": {"walls": ["minecraft:calcite", "minecraft:moss_block", "minecraft:stone"], "floor": ["minecraft:moss_block", "minecraft:calcite"], "trim": "minecraft:stripped_cherry_log", "light": "minecraft:pearlescent_froglight", "pit": "minecraft:moss_block", "plants": ["minecraft:pink_petals", "minecraft:short_grass"], "hanging": ["minecraft:spore_blossom"], "runes": "void", "crystal": "minecraft:cherry_wood", "stream": "minecraft:water"},
+      "mobs": ["cobblecrown:glimmerkin", "cobblecrown:glimmerkin", "cobblecrown:moonhare", "cobblecrown:enchantress", "cobblecrown:sugarmoth"],
+      "elite": "cobblecrown:petal_guardian"
+    },
+    "masters": {
+      "name": "Trial of the Untouched Heart",
+      "icon": "cobblecrown:masters_badge",
+      "about": "Eighteen questions, asked again all at once. The Builders never told anyone what the answer opens.",
+      "cost": {"cobblecrown:normal_soul": 5, "cobblecrown:dragon_soul": 5, "cobblecrown:psychic_soul": 5, "minecraft:diamond": 4},
+      "trial": {"type": "masters", "keepers": [{"name": "Aldous", "greeting": "Eighteen of us said yes to you. I am here to say no."}, {"name": "Ysolde", "greeting": "I asked for this post. Somebody has to be the last to doubt you."}, {"name": "Corvin", "greeting": "A champion stood here once. He answered, and it cost him everything."}, {"name": "Linnea", "greeting": "After this there is only the book."}], "warden": {"name": "Keeper of the First Stone", "greeting": "The king could not pass this room, and neither could anyone he sent. If you do, the tome will open to you, all nineteen pages. Do you still want it?", "beaten": "Then it is you. Read carefully. Not everything in that book was written to be read.", "wins": "Not yet. The book has waited this long."}},
+      "theme": {"walls": ["minecraft:deepslate", "minecraft:calcite", "minecraft:gold_block", "minecraft:amethyst_block"], "floor": ["minecraft:polished_deepslate", "minecraft:calcite"], "trim": "minecraft:chiseled_deepslate", "light": "minecraft:pearlescent_froglight", "pit": "minecraft:deepslate", "plants": [], "hanging": ["minecraft:pointed_dripstone"], "runes": "sand", "crystal": "minecraft:amethyst_block", "stream": "minecraft:water"},
+      "mobs": ["cobblecrown:letterling", "cobblecrown:letterling", "cobblecrown:pagehound", "cobblecrown:inkscribe", "cobblecrown:bookwing"],
+      "elite": "cobblecrown:gatekeeper"
+    }
+  }
+}

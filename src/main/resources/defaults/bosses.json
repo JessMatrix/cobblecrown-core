@@ -1,0 +1,27 @@
+// Items that bosses always drop when killed. Guard Pokemon also leave these bosses alone.
+// Reload with /cobblecrown reload unless a note says restart. Lines starting with // are comments.
+// Delete a setting to go back to its default. Delete the file to get a fresh copy.
+{
+  // entity: item, or { "item": ..., "count": ... }
+  "drops": {
+    "cataclysm:ignis": "cobblecrown:essence_ignis",
+    "cataclysm:netherite_monstrosity": "cobblecrown:essence_netherite_monstrosity",
+    "cataclysm:ender_guardian": "cobblecrown:essence_ender_guardian",
+    "cataclysm:the_harbinger": "cobblecrown:essence_the_harbinger",
+    "cataclysm:the_leviathan": "cobblecrown:essence_the_leviathan",
+    "cataclysm:ancient_remnant": "cobblecrown:essence_ancient_remnant",
+    "cataclysm:maledictus": "cobblecrown:essence_maledictus",
+    "cataclysm:scylla": "cobblecrown:essence_scylla",
+    "mowziesmobs:ferrous_wroughtnaut": "cobblecrown:essence_ferrous_wroughtnaut",
+    "mowziesmobs:frostmaw": "cobblecrown:essence_frostmaw",
+    "mowziesmobs:umvuthi": "cobblecrown:essence_umvuthi",
+    "mowziesmobs:sculptor": "cobblecrown:essence_sculptor",
+    "bosses_of_mass_destruction:lich": "cobblecrown:essence_lich",
+    "bosses_of_mass_destruction:obsidilith": "cobblecrown:essence_obsidilith",
+    "bosses_of_mass_destruction:gauntlet": "cobblecrown:essence_gauntlet",
+    "bosses_of_mass_destruction:void_blossom": "cobblecrown:essence_void_blossom",
+    "ars_nouveau:wilden_boss": "cobblecrown:essence_wilden_boss",
+    "irons_spellbooks:dead_king": "cobblecrown:essence_dead_king",
+    "irons_spellbooks:fire_boss": "cobblecrown:essence_fire_boss"
+  }
+}

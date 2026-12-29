@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "spirit_stone",
+  "pattern": [
+    " S ",
+    "SGS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "cobblecrown:dragon_soul"
+    },
+    "G": {
+      "item": "cobblemon:dragon_gem"
+    }
+  },
+  "result": {
+    "id": "cobblecrown:dragon_spirit_stone",
+    "count": 1
+  }
+}

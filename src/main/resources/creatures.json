@@ -1,0 +1,572 @@
+{
+ "hearthhorn": {
+  "type": "normal",
+  "role": "brute",
+  "width": 0.7,
+  "height": 1.62
+ },
+ "patchhound": {
+  "type": "normal",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.09
+ },
+ "storykeeper": {
+  "type": "normal",
+  "role": "caster",
+  "width": 0.7,
+  "height": 1.85
+ },
+ "crumb": {
+  "type": "normal",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 0.56
+ },
+ "quiltwing": {
+  "type": "normal",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 0.94
+ },
+ "slagbrute": {
+  "type": "fire",
+  "role": "brute",
+  "width": 1.77,
+  "height": 1.72
+ },
+ "cinderhound": {
+  "type": "fire",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.27
+ },
+ "ashcaller": {
+  "type": "fire",
+  "role": "caster",
+  "width": 0.6,
+  "height": 2.02
+ },
+ "emberling": {
+  "type": "fire",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 0.88
+ },
+ "sootwing": {
+  "type": "fire",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 1.09
+ },
+ "tidebreaker": {
+  "type": "water",
+  "role": "brute",
+  "width": 1.77,
+  "height": 1.68
+ },
+ "reefrunner": {
+  "type": "water",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.56
+ },
+ "depthsinger": {
+  "type": "water",
+  "role": "caster",
+  "width": 0.6,
+  "height": 1.14
+ },
+ "puddling": {
+  "type": "water",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 0.5
+ },
+ "riptail": {
+  "type": "water",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 0.94
+ },
+ "rootback": {
+  "type": "grass",
+  "role": "brute",
+  "width": 0.75,
+  "height": 2.39
+ },
+ "briarcat": {
+  "type": "grass",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.02
+ },
+ "bloomwitch": {
+  "type": "grass",
+  "role": "caster",
+  "width": 0.6,
+  "height": 1.69
+ },
+ "sproutling": {
+  "type": "grass",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 1.39
+ },
+ "pollenwing": {
+  "type": "grass",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 0.89
+ },
+ "dynamo_giant": {
+  "type": "electric",
+  "role": "brute",
+  "width": 1.77,
+  "height": 1.68
+ },
+ "voltrunner": {
+  "type": "electric",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.15
+ },
+ "coilmage": {
+  "type": "electric",
+  "role": "caster",
+  "width": 0.6,
+  "height": 1.5
+ },
+ "sparkmite": {
+  "type": "electric",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 0.5
+ },
+ "stormkite": {
+  "type": "electric",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 0.81
+ },
+ "glacier_brute": {
+  "type": "ice",
+  "role": "brute",
+  "width": 1.77,
+  "height": 1.77
+ },
+ "frostprowler": {
+  "type": "ice",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.33
+ },
+ "rimeweaver": {
+  "type": "ice",
+  "role": "caster",
+  "width": 0.6,
+  "height": 1.69
+ },
+ "icicle_imp": {
+  "type": "ice",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 1.0
+ },
+ "snowdrifter": {
+  "type": "ice",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 1.13
+ },
+ "oathbreaker": {
+  "type": "fighting",
+  "role": "brute",
+  "width": 1.9,
+  "height": 1.68
+ },
+ "swiftblade": {
+  "type": "fighting",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.62
+ },
+ "chi_monk": {
+  "type": "fighting",
+  "role": "caster",
+  "width": 0.65,
+  "height": 2.15
+ },
+ "brawlkin": {
+  "type": "fighting",
+  "role": "swarm",
+  "width": 0.73,
+  "height": 1.0
+ },
+ "warkite": {
+  "type": "fighting",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 1.01
+ },
+ "vatback": {
+  "type": "poison",
+  "role": "brute",
+  "width": 0.95,
+  "height": 1.45
+ },
+ "needletail": {
+  "type": "poison",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.1
+ },
+ "plague_warden": {
+  "type": "poison",
+  "role": "caster",
+  "width": 1.04,
+  "height": 2.23
+ },
+ "toxling": {
+  "type": "poison",
+  "role": "swarm",
+  "width": 0.6,
+  "height": 0.81
+ },
+ "fumewing": {
+  "type": "poison",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 1.03
+ },
+ "dune_colossus": {
+  "type": "ground",
+  "role": "brute",
+  "width": 1.88,
+  "height": 1.81
+ },
+ "burrowclaw": {
+  "type": "ground",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 0.94
+ },
+ "clay_priest": {
+  "type": "ground",
+  "role": "caster",
+  "width": 0.6,
+  "height": 1.31
+ },
+ "mudling": {
+  "type": "ground",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 0.5
+ },
+ "dust_djinn": {
+  "type": "ground",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 1.62
+ },
+ "galehorn": {
+  "type": "flying",
+  "role": "brute",
+  "width": 1.9,
+  "height": 1.5
+ },
+ "talonrunner": {
+  "type": "flying",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.62
+ },
+ "cloudcaller": {
+  "type": "flying",
+  "role": "caster",
+  "width": 0.6,
+  "height": 1.81
+ },
+ "featherling": {
+  "type": "flying",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 1.0
+ },
+ "skylance": {
+  "type": "flying",
+  "role": "flyer",
+  "width": 1.2,
+  "height": 0.95
+ },
+ "mind_colossus": {
+  "type": "psychic",
+  "role": "brute",
+  "width": 1.67,
+  "height": 1.93
+ },
+ "dreamstalker": {
+  "type": "psychic",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.15
+ },
+ "oracle": {
+  "type": "psychic",
+  "role": "caster",
+  "width": 0.6,
+  "height": 1.19
+ },
+ "thoughtling": {
+  "type": "psychic",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 0.69
+ },
+ "eyewing": {
+  "type": "psychic",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 1.0
+ },
+ "goliath_beetle": {
+  "type": "bug",
+  "role": "brute",
+  "width": 1.1,
+  "height": 1.57
+ },
+ "mantisblade": {
+  "type": "bug",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.62
+ },
+ "silkspinner": {
+  "type": "bug",
+  "role": "caster",
+  "width": 0.6,
+  "height": 1.2
+ },
+ "grubling": {
+  "type": "bug",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 0.7
+ },
+ "lanternfly": {
+  "type": "bug",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 0.99
+ },
+ "cragback": {
+  "type": "rock",
+  "role": "brute",
+  "width": 0.85,
+  "height": 1.83
+ },
+ "shardhound": {
+  "type": "rock",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.15
+ },
+ "runestone": {
+  "type": "rock",
+  "role": "caster",
+  "width": 0.6,
+  "height": 1.5
+ },
+ "pebblekin": {
+  "type": "rock",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 0.88
+ },
+ "geode_drifter": {
+  "type": "rock",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 1.38
+ },
+ "grave_knight": {
+  "type": "ghost",
+  "role": "brute",
+  "width": 1.39,
+  "height": 2.0
+ },
+ "shadehound": {
+  "type": "ghost",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.26
+ },
+ "mourner": {
+  "type": "ghost",
+  "role": "caster",
+  "width": 1.04,
+  "height": 1.75
+ },
+ "candlekin": {
+  "type": "ghost",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 0.95
+ },
+ "lantern_soul": {
+  "type": "ghost",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 1.46
+ },
+ "drakelord": {
+  "type": "dragon",
+  "role": "brute",
+  "width": 1.9,
+  "height": 2.0
+ },
+ "scaleprowler": {
+  "type": "dragon",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.19
+ },
+ "wyrmsage": {
+  "type": "dragon",
+  "role": "caster",
+  "width": 0.6,
+  "height": 1.33
+ },
+ "hatchling": {
+  "type": "dragon",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 1.06
+ },
+ "skydrake": {
+  "type": "dragon",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 1.32
+ },
+ "duskmaw": {
+  "type": "dark",
+  "role": "brute",
+  "width": 1.77,
+  "height": 1.88
+ },
+ "nightprowler": {
+  "type": "dark",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.37
+ },
+ "hexer": {
+  "type": "dark",
+  "role": "caster",
+  "width": 0.7,
+  "height": 2.23
+ },
+ "gloomling": {
+  "type": "dark",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 0.56
+ },
+ "duskcrow": {
+  "type": "dark",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 1.01
+ },
+ "ironclad": {
+  "type": "steel",
+  "role": "brute",
+  "width": 1.84,
+  "height": 1.87
+ },
+ "gearhound": {
+  "type": "steel",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.21
+ },
+ "magnetarch": {
+  "type": "steel",
+  "role": "caster",
+  "width": 0.6,
+  "height": 1.5
+ },
+ "cogling": {
+  "type": "steel",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 0.56
+ },
+ "bladewing": {
+  "type": "steel",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 0.93
+ },
+ "petal_guardian": {
+  "type": "fairy",
+  "role": "brute",
+  "width": 1.67,
+  "height": 1.86
+ },
+ "moonhare": {
+  "type": "fairy",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.44
+ },
+ "enchantress": {
+  "type": "fairy",
+  "role": "caster",
+  "width": 0.6,
+  "height": 1.69
+ },
+ "glimmerkin": {
+  "type": "fairy",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 1.0
+ },
+ "sugarmoth": {
+  "type": "fairy",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 1.07
+ },
+ "gatekeeper": {
+  "type": "masters",
+  "role": "brute",
+  "width": 1.79,
+  "height": 1.99
+ },
+ "pagehound": {
+  "type": "masters",
+  "role": "stalker",
+  "width": 0.6,
+  "height": 1.21
+ },
+ "inkscribe": {
+  "type": "masters",
+  "role": "caster",
+  "width": 0.7,
+  "height": 2.23
+ },
+ "letterling": {
+  "type": "masters",
+  "role": "swarm",
+  "width": 0.45,
+  "height": 0.69
+ },
+ "bookwing": {
+  "type": "masters",
+  "role": "flyer",
+  "width": 0.6,
+  "height": 0.81
+ }
+}

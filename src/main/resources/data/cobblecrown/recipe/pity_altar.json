@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GEG",
+    "SAS",
+    "DBD"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "S": {
+      "item": "ars_nouveau:source_gem_block"
+    },
+    "A": {
+      "item": "cobblecrown:blank_effigy"
+    },
+    "D": {
+      "item": "minecraft:polished_deepslate"
+    },
+    "B": {
+      "item": "minecraft:diamond_block"
+    }
+  },
+  "result": {
+    "id": "cobblecrown:pity_altar",
+    "count": 1
+  }
+}

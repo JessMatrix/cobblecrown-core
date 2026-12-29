@@ -1,0 +1,20 @@
+// Speeds up slow parts of the game and of other mods.
+// Reload with /cobblecrown reload unless a note says restart. Lines starting with // are comments.
+// Delete a setting to go back to its default. Delete the file to get a fresh copy.
+{
+  // Cobblemon checks which Pokemon you look at, for its name tag, in 1000 small steps. This does it in one step with the same answer.
+  "fast_look_check": true,
+
+  // Show the NoiseRouter and Biome builder lines on the F3 screen. They cost most of your FPS while F3 is open.
+  "f3_terrain_numbers": false,
+
+  // Let Voxy clean up all of the game's memory when you join a world or change the render distance. It freezes the game for most of a second.
+  "voxy_clean_up": false,
+
+  // How many blocks away these are still drawn. The game's own limit is 64. Blocks on flying ships are always drawn.
+  "draw_distance": {
+    "minecraft:sign": 40, "minecraft:hanging_sign": 40, "cobblemon:sign": 40, "cobblemon:hanging_sign": 40,
+    "minecraft:decorated_pot": 40, "minecraft:mob_spawner": 32, "minecraft:trial_spawner": 32,
+    "cobblemon:berry": 48
+  }
+}

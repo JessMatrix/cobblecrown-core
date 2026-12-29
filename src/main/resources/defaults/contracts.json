@@ -1,0 +1,31 @@
+// The Contract Board: each player gets a few Pokemon to deliver. A delivered Pokemon is given away for good.
+// Reload with /cobblecrown reload unless a note says restart. Lines starting with // are comments.
+// Delete a setting to go back to its default. Delete the file to get a fresh copy.
+{
+  // Minecraft days until a player gets new contracts.
+  "days": 1,
+
+  // One contract for each entry. It asks for a Pokemon that spawns in the wild in one of these groups.
+  "slots": [["common"], ["uncommon"], ["rare", "ultra-rare"]],
+
+  // Coins for the right Pokemon, in spurs (a cog is 64, a crown is 512), by how rare it is in the wild.
+  "base_pay": {"common": 32, "uncommon": 64, "rare": 192, "ultra-rare": 384},
+
+  // How many extra wishes each contract has.
+  "wishes": 4,
+
+  // What each kind of wish adds, in percent of the base coins. Set one to 0 to never ask for it.
+  "bonuses": {"level": 25, "gender": 25, "ability": 50, "nature": 50, "iv": 50, "ev": 75, "form": 75},
+
+  // Percent added when every wish matches, and for any shiny Pokemon.
+  "all_wishes_bonus": 100,
+  "shiny_bonus": 300,
+
+  // The least that an IV wish (0 to 31) and an EV wish (0 to 252) ask for.
+  "iv_at_least": 20,
+  "ev_at_least": 100,
+
+  // Never asked for: Pokemon with these Cobblemon labels, and these species.
+  "excluded_labels": ["legendary", "mythical", "ultra_beast", "paradox"],
+  "excluded_species": []
+}

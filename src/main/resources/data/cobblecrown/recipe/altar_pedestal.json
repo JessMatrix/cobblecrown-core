@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SGS",
+    " P ",
+    "TTT"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:deepslate_tile_slab"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "P": {
+      "item": "minecraft:polished_deepslate"
+    },
+    "T": {
+      "item": "minecraft:deepslate_tiles"
+    }
+  },
+  "result": {
+    "id": "cobblecrown:altar_pedestal",
+    "count": 1
+  }
+}

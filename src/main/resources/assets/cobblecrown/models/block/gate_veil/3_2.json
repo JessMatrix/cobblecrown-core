@@ -1,0 +1,1 @@
+{"render_type":"minecraft:translucent","textures":{"veil":"cobblecrown:block/gate_veil","particle":"cobblecrown:block/gate_veil"},"elements":[{"from":[0,0,8],"to":[16,16,8],"shade":false,"faces":{"north":{"uv":[12,4,16,8],"texture":"#veil"},"south":{"uv":[16,4,12,8],"texture":"#veil"}}}]}

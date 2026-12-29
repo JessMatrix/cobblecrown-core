@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:thunder_stone"
+    },
+    "A": {
+      "item": "cobblemon:swift_feather"
+    },
+    "C": {
+      "item": "cobblecrown:tectonic_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:electric_gem"
+    },
+    "H": {
+      "item": "cobblemon:flying_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:lightning_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:storm_wing"
+  }
+}

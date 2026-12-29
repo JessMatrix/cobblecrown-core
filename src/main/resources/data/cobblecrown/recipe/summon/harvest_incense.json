@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:hard_stone"
+    },
+    "A": {
+      "item": "ars_nouveau:earth_essence"
+    },
+    "C": {
+      "item": "cobblecrown:tectonic_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:ground_gem"
+    },
+    "H": {
+      "item": "cobblemon:flying_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:nature_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:harvest_incense"
+  }
+}

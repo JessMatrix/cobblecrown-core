@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:dragon_scale"
+    },
+    "A": {
+      "item": "minecraft:redstone_block"
+    },
+    "C": {
+      "item": "cobblecrown:astral_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:dragon_gem"
+    },
+    "H": {
+      "item": "cobblemon:psychic_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:arcane_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:red_eon_ticket"
+  }
+}

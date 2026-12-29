@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:leaf_stone"
+    },
+    "A": {
+      "item": "ars_nouveau:air_essence"
+    },
+    "C": {
+      "item": "cobblecrown:astral_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:grass_gem"
+    },
+    "H": {
+      "item": "cobblemon:fighting_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:nature_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:grassland_crest"
+  }
+}

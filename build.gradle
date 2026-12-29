@@ -1,0 +1,48 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.152'
+}
+
+version = mod_version
+group = mod_id
+base { archivesName = "${mod_id}-neoforge-${minecraft_version}" }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+def packMods = file(pack_mods)
+def packJars = { List<String> patterns -> fileTree(packMods) { patterns.each { include it } } }
+// Create ships its libraries inside its own jar.
+def createLibs = tasks.register('unpackCreateLibs', Copy) {
+    from { packJars(['create-1.21.1-*.jar']).collect { zipTree(it).matching { include 'META-INF/jarjar/*.jar' } } }
+    eachFile { path = name }
+    includeEmptyDirs = false
+    into layout.buildDirectory.dir('createLibs')
+}
+
+repositories { mavenCentral() }
+
+dependencies {
+    compileOnly packJars(['Cobblemon-neoforge-*.jar', 'create-1.21.1-*.jar', 'jei-1.21.1-*.jar', 'rctapi-neoforge-*.jar', 'architectury-*-neoforge.jar'])
+    compileOnly fileTree(layout.buildDirectory.dir('createLibs')) { include '*.jar'; builtBy createLibs }
+    compileOnly 'org.jetbrains.kotlin:kotlin-stdlib:2.0.21'
+}
+
+neoForge {
+    version = neo_version
+    mods {
+        "${mod_id}" { sourceSet sourceSets.main }
+    }
+    runs {
+        client {
+            type = 'client'
+            gameDirectory = file('run/client')
+            jvmArgument '-Xmx6G'
+        }
+    }
+}
+
+tasks.named('processResources') {
+    def props = [mod_id: mod_id, mod_name: mod_name, mod_version: mod_version]
+    inputs.properties props
+    filesMatching('META-INF/neoforge.mods.toml') { expand props }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

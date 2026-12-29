@@ -1,0 +1,80 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "cobblecrown:attuned_abyssal_relic"
+  },
+  "transitional_item": {
+    "id": "cobblecrown:incomplete_abyssal_core"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "id": "cobblecrown:abyssal_legendary_core"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "cobblecrown:incomplete_abyssal_core"
+        },
+        {
+          "type": "neoforge:single",
+          "fluid": "irons_spellbooks:epic_ink",
+          "amount": 250
+        }
+      ],
+      "results": [
+        {
+          "id": "cobblecrown:incomplete_abyssal_core"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "cobblecrown:incomplete_abyssal_core"
+        },
+        {
+          "item": "create:precision_mechanism"
+        }
+      ],
+      "results": [
+        {
+          "id": "cobblecrown:incomplete_abyssal_core"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "cobblecrown:incomplete_abyssal_core"
+        },
+        {
+          "item": "cataclysm:cursium_ingot"
+        }
+      ],
+      "results": [
+        {
+          "id": "cobblecrown:incomplete_abyssal_core"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "cobblecrown:incomplete_abyssal_core"
+        }
+      ],
+      "results": [
+        {
+          "id": "cobblecrown:incomplete_abyssal_core"
+        }
+      ]
+    }
+  ]
+}

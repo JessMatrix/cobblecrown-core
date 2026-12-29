@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:water_stone"
+    },
+    "A": {
+      "item": "minecraft:prismarine_crystals"
+    },
+    "C": {
+      "item": "cobblecrown:abyssal_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:water_gem"
+    },
+    "H": {
+      "item": "cobblemon:water_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:holy_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:north_wind_ash"
+  }
+}

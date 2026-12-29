@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:water_stone"
+    },
+    "A": {
+      "item": "cobblemon:swift_feather"
+    },
+    "C": {
+      "item": "cobblecrown:abyssal_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:psychic_gem"
+    },
+    "H": {
+      "item": "cobblemon:flying_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:protection_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:silver_wing"
+  }
+}

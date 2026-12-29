@@ -1,0 +1,148 @@
+// Jobs for pastured Pokemon near a Poke Chest.
+// Reload with /cobblecrown reload unless a note says restart. Lines starting with // are comments.
+// Delete a setting to go back to its default. Delete the file to get a fresh copy.
+{
+  // Blocks from the chest: sideways, then up and down.
+  "range": 10,
+
+  "range_vertical": 5,
+
+  // What workers eat, and the seconds of work each one gives.
+  "food": "minecraft:sweet_berries",
+
+  "food_seconds": 120,
+
+  // Work speed at a score of 0 and of 1. Half the score is level, a quarter each is the IV and EV of the job's stat.
+  "speed_min": 1.0,
+
+  "speed_max": 8.0,
+
+  // Which job each type does: guard, water, harvest, heat, carry, power or mine. Types left out only ranch.
+  "type_jobs": {
+    "fighting": "guard",
+    "water": "water",
+    "grass": "harvest",
+    "bug": "harvest",
+    "fire": "heat",
+    "normal": "carry",
+    "fairy": "carry",
+    "electric": "power",
+    "rock": "mine",
+    "ground": "mine",
+    "steel": "mine"
+  },
+
+  // Dual types take the first of these with work to do. Remove a job here to turn it off.
+  "job_order": [
+    "guard", "water", "harvest", "heat", "carry", "power", "mine"
+  ],
+
+  // HP, ATTACK, DEFENCE, SPECIAL_ATTACK, SPECIAL_DEFENCE or SPEED.
+  "job_stats": {
+    "guard": "ATTACK",
+    "water": "SPECIAL_ATTACK",
+    "harvest": "SPEED",
+    "carry": "SPEED",
+    "mine": "ATTACK",
+    "heat": "SPECIAL_ATTACK",
+    "power": "SPECIAL_ATTACK",
+    "ranch": "HP"
+  },
+
+  // Watering radius at level 1 and level 100.
+  "water_radius_min": 2,
+
+  "water_radius_max": 10,
+
+  // Seconds between watering and harvesting actions at 1x speed.
+  "field_seconds": 8.0,
+
+  // Power for accumulators at 1x speed, in FE per tick.
+  "fe_per_tick": 20,
+
+  // Score needed to superheat Blaze Burners.
+  "superheat_score": 0.8,
+
+  "heat_seconds": 40.0,
+
+  // Most items a carrier takes at a score of 0 and of 1.
+  "carry_min": 4,
+
+  "carry_max": 64,
+
+  // Seconds a depot's item must sit still before it is taken, so machines can finish.
+  "depot_settle_seconds": 10,
+
+  // Seconds before a Pokemon gives up on something it cannot reach.
+  "walk_timeout_seconds": 30,
+
+  // Guards: range, highest health they will fight, and stacks of loot carried before a trip to the chest.
+  "guard_range": 12,
+
+  "guard_range_vertical": 6,
+
+  "guard_max_health": 100,
+
+  "guard_loot_stacks": 6,
+
+  // Damage per hit: base + Attack stat x multiplier.
+  "guard_damage_base": 2.0,
+
+  "guard_damage_per_attack": 0.0666667,
+
+  // Guards cannot be hurt while on duty.
+  "guards_invulnerable": true,
+
+  // type: item and seconds of work for each at 1x speed.
+  "ranch_goods": {
+    "grass": {"item": "minecraft:wheat", "seconds": 160},
+    "bug": {"item": "minecraft:honeycomb", "seconds": 160},
+    "flying": {"item": "minecraft:feather", "seconds": 160},
+    "water": {"item": "minecraft:cod", "seconds": 160},
+    "ice": {"item": "minecraft:packed_ice", "seconds": 160},
+    "poison": {"item": "minecraft:slime_ball", "seconds": 160},
+    "fairy": {"item": "minecraft:white_wool", "seconds": 160},
+    "psychic": {"item": "minecraft:amethyst_shard", "seconds": 160},
+    "fighting": {"item": "minecraft:leather", "seconds": 160},
+    "dark": {"item": "minecraft:gunpowder", "seconds": 160},
+    "ghost": {"item": "minecraft:phantom_membrane", "seconds": 320},
+    "dragon": {"item": "minecraft:armadillo_scute", "seconds": 320}
+  },
+
+  // Seconds of work per ore at 1x speed. The first name found in the ore's ID wins.
+  "ore_seconds": {
+    "ancient_debris": 14400,
+    "mithril": 3600,
+    "orichalcum": 3600,
+    "void_matter": 3600,
+    "scorched_metal": 3600,
+    "diamond": 1920,
+    "emerald": 1200,
+    "platinum": 1200,
+    "stone_ore": 1200,
+    "ruby": 1200,
+    "pearl": 1200,
+    "gold": 240,
+    "redstone": 240,
+    "lapis": 240,
+    "coal": 160,
+    "copper": 160,
+    "iron": 160,
+    "zinc": 160,
+    "quartz": 160
+  },
+
+  "ore_seconds_default": 1200,
+
+  // Species with a physical attack animation. Others lunge instead.
+  "attack_animated": [
+    "annihilape", "archaludon", "beldum", "blaziken", "bronzong", "buzzwole", "corsola", "croagunk", "crustle",
+    "dialga", "diglett", "drilbur", "dugtrio", "duraludon", "dwebble", "excadrill", "falinks", "garchomp",
+    "golurk", "graveler", "groudon", "ironhands", "irontreads", "ironvaliant", "jirachi", "kartana", "keldeo",
+    "klang", "kleavor", "klink", "klinklang", "krokorok", "krookodile", "landorus", "lunatone", "mamoswine",
+    "marshadow", "melmetal", "metagross", "metang", "nidoking", "nincada", "nosepass", "okidogi", "orthworm",
+    "piloswine", "poliwrath", "primeape", "probopass", "rhydon", "rhyhorn", "rhyperior", "sandile",
+    "sandshrew", "skarmory", "slitherwing", "solrock", "swinub", "tinkaton", "toxicroak", "tyrantrum",
+    "tyrogue", "virizion", "zygarde"
+  ]
+}

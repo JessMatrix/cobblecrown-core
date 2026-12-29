@@ -1,0 +1,1168 @@
+// Which legendaries the altar can summon, and what each one needs.
+// Reload with /cobblecrown reload unless a note says restart. Lines starting with // are comments.
+// Delete a setting to go back to its default. Delete the file to get a fresh copy.
+// 
+// Key:       the Cobblemon species.
+// form_of:   listed as a form of that legendary, with "form" as the name of the form (optional).
+// pokemon:   how Cobblemon calls it, for forms like "articuno galarian" (optional).
+// item:      used on the core. Any item works.
+// types:     one or two types. They choose the spikes and crystal colours.
+// offerings: one to sixteen items for the pedestals.
+// caught:    species the player must have caught first (optional).
+// when:      day, night, clear_day, clear_night, rain, thunder, full_moon or new_moon (optional).
+// level:     overrides the level in altar.json (optional).
+// The crafting recipes of the summon items are separate: change those with a datapack.
+{
+  "legends": {
+    "articuno": {
+      "name": "Articuno",
+      "item": "cobblecrown:glacial_wing",
+      "types": ["ice", "flying"],
+      "offerings": [
+        "cobblecrown:essence_maledictus", "cobblemon:ice_stone", "cobblemon:ice_stone",
+        "cobblemon:swift_feather", "irons_spellbooks:ice_rune", "irons_spellbooks:ice_rune",
+        "cobblemon:ice_gem", "cobblemon:flying_gem",
+        "cobblecrown:ice_spirit_stone", "cobblecrown:ice_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "irons_spellbooks:frozen_bone", "cobblemon:sharp_beak", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ]
+    },
+    "zapdos": {
+      "name": "Zapdos",
+      "item": "cobblecrown:storm_wing",
+      "types": ["electric", "flying"],
+      "offerings": [
+        "cobblecrown:essence_ferrous_wroughtnaut", "cobblemon:thunder_stone", "cobblemon:thunder_stone",
+        "cobblemon:swift_feather", "irons_spellbooks:lightning_rune", "irons_spellbooks:lightning_rune",
+        "cobblemon:electric_gem", "cobblemon:flying_gem",
+        "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "cobblemon:electirizer", "cobblemon:sharp_beak", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ],
+      "when": "thunder"
+    },
+    "moltres": {
+      "name": "Moltres",
+      "item": "cobblecrown:ember_wing",
+      "types": ["fire", "flying"],
+      "offerings": [
+        "cobblecrown:essence_umvuthi", "cobblemon:fire_stone", "cobblemon:fire_stone",
+        "cobblemon:swift_feather", "irons_spellbooks:cinder_essence", "irons_spellbooks:cinder_essence",
+        "cobblemon:fire_gem", "cobblemon:flying_gem",
+        "cobblecrown:fire_spirit_stone", "cobblecrown:fire_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "cobblemon:charcoal_stick", "ars_nouveau:wilden_wing", "cobblecrown:essence_wilden_boss", "minecraft:echo_shard"
+      ]
+    },
+    "mew": {
+      "name": "Mew",
+      "item": "cobblecrown:old_sea_map",
+      "types": ["psychic"],
+      "offerings": [
+        "cobblecrown:essence_sculptor", "minecraft:map", "minecraft:map", "ars_nouveau:conjuration_essence",
+        "irons_spellbooks:arcane_rune", "irons_spellbooks:arcane_rune", "cobblemon:psychic_gem",
+        "cobblemon:psychic_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "irons_spellbooks:ancient_knowledge_fragment", "cobblemon:twisted_spoon", "cobblecrown:essence_lich", "minecraft:echo_shard"
+      ]
+    },
+    "articuno_galarian": {
+      "name": "Galarian Articuno",
+      "form_of": "articuno",
+      "form": "Galarian",
+      "pokemon": "articuno galarian",
+      "item": "cobblecrown:cruel_wing",
+      "types": ["psychic", "flying"],
+      "offerings": [
+        "cobblecrown:essence_lich", "cobblemon:dawn_stone", "cobblemon:dawn_stone",
+        "cobblemon:swift_feather", "irons_spellbooks:ice_rune", "irons_spellbooks:ice_rune",
+        "cobblemon:psychic_gem", "cobblemon:flying_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "cobblemon:twisted_spoon", "cobblemon:sharp_beak", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ]
+    },
+    "zapdos_galarian": {
+      "name": "Galarian Zapdos",
+      "form_of": "zapdos",
+      "form": "Galarian",
+      "pokemon": "zapdos galarian",
+      "item": "cobblecrown:thunderous_wing",
+      "types": ["fighting", "flying"],
+      "offerings": [
+        "cobblecrown:essence_gauntlet", "cobblemon:thunder_stone", "cobblemon:thunder_stone",
+        "cobblemon:swift_feather", "irons_spellbooks:evocation_rune", "irons_spellbooks:evocation_rune",
+        "cobblemon:fighting_gem", "cobblemon:flying_gem",
+        "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "cobblemon:black_belt", "ars_nouveau:wilden_wing", "cobblecrown:essence_wilden_boss", "minecraft:echo_shard"
+      ]
+    },
+    "moltres_galarian": {
+      "name": "Galarian Moltres",
+      "form_of": "moltres",
+      "form": "Galarian",
+      "pokemon": "moltres galarian",
+      "item": "cobblecrown:malevolent_wing",
+      "types": ["dark", "flying"],
+      "offerings": [
+        "cobblecrown:essence_dead_king", "cobblemon:dusk_stone", "cobblemon:dusk_stone",
+        "cobblemon:swift_feather", "irons_spellbooks:blood_rune", "irons_spellbooks:blood_rune",
+        "cobblemon:dark_gem", "cobblemon:flying_gem",
+        "cobblecrown:dark_spirit_stone", "cobblecrown:dark_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "cobblemon:black_glasses", "minecraft:phantom_membrane", "cobblecrown:essence_obsidilith", "minecraft:echo_shard"
+      ]
+    },
+    "mewtwo": {
+      "name": "Mewtwo",
+      "item": "cobblecrown:ancient_dna_sample",
+      "types": ["psychic"],
+      "offerings": [
+        "cobblecrown:essence_the_harbinger", "cobblemon:dawn_stone", "cobblemon:dawn_stone",
+        "create:precision_mechanism", "irons_spellbooks:blood_rune", "irons_spellbooks:blood_rune",
+        "cobblemon:psychic_gem", "cobblemon:psychic_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "irons_spellbooks:ancient_knowledge_fragment", "cobblemon:twisted_spoon", "cobblecrown:essence_lich", "minecraft:nether_star"
+      ],
+      "caught": ["mew"]
+    },
+    "raikou": {
+      "name": "Raikou",
+      "item": "cobblecrown:thunder_ash",
+      "types": ["electric"],
+      "offerings": [
+        "cobblecrown:essence_the_harbinger", "cobblemon:thunder_stone", "cobblemon:thunder_stone",
+        "minecraft:blaze_powder", "irons_spellbooks:lightning_rune", "irons_spellbooks:lightning_rune",
+        "cobblemon:electric_gem", "cobblemon:electric_gem",
+        "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone",
+        "minecraft:lightning_rod", "cobblemon:magnet", "cobblecrown:essence_scylla", "minecraft:nether_star"
+      ],
+      "caught": ["hooh"]
+    },
+    "entei": {
+      "name": "Entei",
+      "item": "cobblecrown:volcano_ash",
+      "types": ["fire"],
+      "offerings": [
+        "cobblecrown:essence_ancient_remnant", "cobblemon:fire_stone", "cobblemon:fire_stone",
+        "minecraft:blaze_powder", "irons_spellbooks:fire_rune", "irons_spellbooks:fire_rune",
+        "cobblemon:fire_gem", "cobblemon:fire_gem",
+        "cobblecrown:fire_spirit_stone", "cobblecrown:fire_spirit_stone", "cobblecrown:fire_spirit_stone", "cobblecrown:fire_spirit_stone",
+        "cobblemon:charcoal_stick", "irons_spellbooks:cinder_essence", "cobblecrown:essence_ignis", "minecraft:nether_star"
+      ],
+      "caught": ["hooh"]
+    },
+    "suicune": {
+      "name": "Suicune",
+      "item": "cobblecrown:north_wind_ash",
+      "types": ["water"],
+      "offerings": [
+        "cobblecrown:essence_scylla", "cobblemon:water_stone", "cobblemon:water_stone",
+        "minecraft:prismarine_crystals", "irons_spellbooks:holy_rune", "irons_spellbooks:holy_rune",
+        "cobblemon:water_gem", "cobblemon:water_gem",
+        "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone",
+        "minecraft:heart_of_the_sea", "minecraft:nautilus_shell", "cobblecrown:essence_the_leviathan", "minecraft:nether_star"
+      ],
+      "caught": ["hooh"]
+    },
+    "lugia": {
+      "name": "Lugia",
+      "item": "cobblecrown:silver_wing",
+      "types": ["psychic", "flying"],
+      "offerings": [
+        "cobblecrown:essence_the_leviathan", "cobblemon:water_stone", "cobblemon:water_stone",
+        "cobblemon:swift_feather", "irons_spellbooks:protection_rune", "irons_spellbooks:protection_rune",
+        "cobblemon:psychic_gem", "cobblemon:flying_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "ars_nouveau:conjuration_essence", "ars_nouveau:wilden_wing", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ]
+    },
+    "hooh": {
+      "name": "Ho-Oh",
+      "item": "cobblecrown:rainbow_wing",
+      "types": ["fire", "flying"],
+      "offerings": [
+        "cobblecrown:essence_umvuthi", "cobblemon:sun_stone", "cobblemon:sun_stone", "cobblemon:swift_feather",
+        "irons_spellbooks:holy_rune", "irons_spellbooks:holy_rune", "cobblemon:fire_gem",
+        "cobblemon:flying_gem",
+        "cobblecrown:fire_spirit_stone", "cobblecrown:fire_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "cobblemon:charcoal_stick", "ars_nouveau:wilden_wing", "cobblecrown:essence_wilden_boss", "minecraft:echo_shard"
+      ],
+      "when": "clear_day"
+    },
+    "celebi": {
+      "name": "Celebi",
+      "item": "cobblecrown:gs_ball",
+      "types": ["psychic", "grass"],
+      "offerings": [
+        "cobblecrown:essence_dead_king", "cobblemon:leaf_stone", "cobblemon:leaf_stone",
+        "minecraft:gold_block", "irons_spellbooks:nature_rune", "irons_spellbooks:nature_rune",
+        "cobblemon:psychic_gem", "cobblemon:grass_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:grass_spirit_stone", "cobblecrown:grass_spirit_stone",
+        "irons_spellbooks:ancient_knowledge_fragment", "minecraft:glistering_melon_slice", "cobblecrown:essence_void_blossom", "minecraft:echo_shard"
+      ]
+    },
+    "regirock": {
+      "name": "Regirock",
+      "item": "cobblecrown:rock_tablet",
+      "types": ["rock"],
+      "offerings": [
+        "cobblecrown:essence_ancient_remnant", "cobblemon:hard_stone", "cobblemon:hard_stone",
+        "ars_nouveau:earth_essence", "irons_spellbooks:protection_rune", "irons_spellbooks:protection_rune",
+        "cobblemon:rock_gem", "cobblemon:rock_gem",
+        "cobblecrown:rock_spirit_stone", "cobblecrown:rock_spirit_stone", "cobblecrown:rock_spirit_stone", "cobblecrown:rock_spirit_stone",
+        "minecraft:obsidian", "cobblemon:protector", "cobblecrown:essence_obsidilith", "minecraft:echo_shard"
+      ]
+    },
+    "regice": {
+      "name": "Regice",
+      "item": "cobblecrown:ice_tablet",
+      "types": ["ice"],
+      "offerings": [
+        "cobblecrown:essence_frostmaw", "cobblemon:never_melt_ice", "cobblemon:never_melt_ice",
+        "ars_nouveau:water_essence", "irons_spellbooks:ice_rune", "irons_spellbooks:ice_rune",
+        "cobblemon:ice_gem", "cobblemon:ice_gem",
+        "cobblecrown:ice_spirit_stone", "cobblecrown:ice_spirit_stone", "cobblecrown:ice_spirit_stone", "cobblecrown:ice_spirit_stone",
+        "irons_spellbooks:frozen_bone", "minecraft:blue_ice", "cobblecrown:essence_maledictus", "minecraft:echo_shard"
+      ]
+    },
+    "registeel": {
+      "name": "Registeel",
+      "item": "cobblecrown:steel_tablet",
+      "types": ["steel"],
+      "offerings": [
+        "cobblecrown:essence_ferrous_wroughtnaut", "cobblemon:metal_coat", "cobblemon:metal_coat",
+        "create:sturdy_sheet", "irons_spellbooks:protection_rune", "irons_spellbooks:protection_rune",
+        "cobblemon:steel_gem", "cobblemon:steel_gem",
+        "cobblecrown:steel_spirit_stone", "cobblecrown:steel_spirit_stone", "cobblecrown:steel_spirit_stone", "cobblecrown:steel_spirit_stone",
+        "minecraft:netherite_scrap", "irons_spellbooks:mithril_ingot", "cobblecrown:essence_the_harbinger", "minecraft:echo_shard"
+      ]
+    },
+    "latias": {
+      "name": "Latias",
+      "item": "cobblecrown:red_eon_ticket",
+      "types": ["dragon", "psychic"],
+      "offerings": [
+        "cobblecrown:essence_lich", "cobblemon:dragon_scale", "cobblemon:dragon_scale",
+        "minecraft:redstone_block", "irons_spellbooks:arcane_rune", "mega_showdown:soul_dew",
+        "cobblemon:dragon_gem", "cobblemon:psychic_gem",
+        "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "ars_nouveau:wilden_horn", "irons_spellbooks:ancient_knowledge_fragment", "cobblecrown:essence_ender_guardian", "minecraft:echo_shard"
+      ]
+    },
+    "latios": {
+      "name": "Latios",
+      "item": "cobblecrown:blue_eon_ticket",
+      "types": ["dragon", "psychic"],
+      "offerings": [
+        "cobblecrown:essence_lich", "cobblemon:dragon_scale", "cobblemon:dragon_scale",
+        "minecraft:lapis_block", "irons_spellbooks:arcane_rune", "mega_showdown:soul_dew",
+        "cobblemon:dragon_gem", "cobblemon:psychic_gem",
+        "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "cobblemon:dragon_fang", "irons_spellbooks:ancient_knowledge_fragment", "cobblecrown:essence_ender_guardian", "minecraft:echo_shard"
+      ]
+    },
+    "kyogre": {
+      "name": "Kyogre",
+      "item": "cobblecrown:awakened_blue_orb",
+      "types": ["water"],
+      "offerings": [
+        "cobblecrown:essence_the_leviathan", "cobblemon:mystic_water", "cobblemon:mystic_water",
+        "minecraft:prismarine_crystals", "irons_spellbooks:lightning_rune", "irons_spellbooks:lightning_rune",
+        "cobblemon:water_gem", "cobblemon:water_gem",
+        "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone",
+        "minecraft:heart_of_the_sea", "cobblemon:prism_scale", "cobblecrown:essence_scylla", "minecraft:echo_shard"
+      ],
+      "when": "rain"
+    },
+    "groudon": {
+      "name": "Groudon",
+      "item": "cobblecrown:awakened_red_orb",
+      "types": ["ground"],
+      "offerings": [
+        "cobblecrown:essence_ignis", "cobblemon:heat_rock", "cobblemon:heat_rock", "minecraft:magma_cream",
+        "irons_spellbooks:fire_rune", "irons_spellbooks:fire_rune", "cobblemon:ground_gem",
+        "cobblemon:ground_gem",
+        "cobblecrown:ground_spirit_stone", "cobblecrown:ground_spirit_stone", "cobblecrown:ground_spirit_stone", "cobblecrown:ground_spirit_stone",
+        "minecraft:ancient_debris", "cobblemon:soft_sand", "cobblecrown:essence_ancient_remnant", "minecraft:echo_shard"
+      ],
+      "when": "clear_day"
+    },
+    "rayquaza": {
+      "name": "Rayquaza",
+      "item": "cobblecrown:jade_orb",
+      "types": ["dragon", "flying"],
+      "offerings": [
+        "cobblecrown:essence_ender_guardian", "cobblemon:dragon_scale", "cobblemon:dragon_scale",
+        "aeronautics:levitite", "irons_spellbooks:ender_rune", "irons_spellbooks:ender_rune",
+        "cobblemon:dragon_gem", "cobblemon:flying_gem",
+        "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "cobblemon:dragon_fang", "cobblemon:sharp_beak", "cobblecrown:essence_umvuthi", "minecraft:nether_star"
+      ],
+      "caught": ["kyogre", "groudon"]
+    },
+    "jirachi": {
+      "name": "Jirachi",
+      "item": "cobblecrown:wish_tag",
+      "types": ["steel", "psychic"],
+      "offerings": [
+        "cobblecrown:essence_sculptor", "cobblemon:moon_stone", "cobblemon:moon_stone",
+        "ars_nouveau:conjuration_essence", "irons_spellbooks:holy_rune", "irons_spellbooks:holy_rune",
+        "cobblemon:steel_gem", "cobblemon:psychic_gem",
+        "cobblecrown:steel_spirit_stone", "cobblecrown:steel_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "irons_spellbooks:mithril_ingot", "irons_spellbooks:ancient_knowledge_fragment", "cobblecrown:essence_lich", "minecraft:echo_shard"
+      ],
+      "when": "clear_night"
+    },
+    "deoxys": {
+      "name": "Deoxys",
+      "item": "cobblecrown:meteorite_shard",
+      "types": ["psychic"],
+      "offerings": [
+        "cobblecrown:essence_obsidilith", "cobblemon:dawn_stone", "cobblemon:dawn_stone",
+        "minecraft:chorus_fruit", "irons_spellbooks:ender_rune", "irons_spellbooks:ender_rune",
+        "cobblemon:psychic_gem", "cobblemon:psychic_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "ars_nouveau:conjuration_essence", "cobblemon:twisted_spoon", "cobblecrown:essence_lich", "minecraft:echo_shard"
+      ],
+      "caught": ["rayquaza"]
+    },
+    "uxie": {
+      "name": "Uxie",
+      "item": "cobblecrown:acuity_crystal",
+      "types": ["psychic"],
+      "offerings": [
+        "cobblecrown:essence_maledictus", "cobblemon:twisted_spoon", "cobblemon:twisted_spoon",
+        "ars_nouveau:manipulation_essence", "irons_spellbooks:ice_rune", "irons_spellbooks:ice_rune",
+        "cobblemon:psychic_gem", "cobblemon:psychic_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "ars_nouveau:conjuration_essence", "irons_spellbooks:ancient_knowledge_fragment", "cobblecrown:essence_lich", "minecraft:echo_shard"
+      ]
+    },
+    "mesprit": {
+      "name": "Mesprit",
+      "item": "cobblecrown:verity_crystal",
+      "types": ["psychic"],
+      "offerings": [
+        "cobblecrown:essence_void_blossom", "cobblemon:twisted_spoon", "cobblemon:twisted_spoon",
+        "ars_nouveau:conjuration_essence", "irons_spellbooks:nature_rune", "irons_spellbooks:nature_rune",
+        "cobblemon:psychic_gem", "cobblemon:psychic_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "irons_spellbooks:ancient_knowledge_fragment", "ars_nouveau:conjuration_essence", "cobblecrown:essence_lich", "minecraft:echo_shard"
+      ]
+    },
+    "azelf": {
+      "name": "Azelf",
+      "item": "cobblecrown:valor_crystal",
+      "types": ["psychic"],
+      "offerings": [
+        "cobblecrown:essence_fire_boss", "cobblemon:twisted_spoon", "cobblemon:twisted_spoon",
+        "ars_nouveau:abjuration_essence", "irons_spellbooks:fire_rune", "irons_spellbooks:fire_rune",
+        "cobblemon:psychic_gem", "cobblemon:psychic_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "ars_nouveau:conjuration_essence", "irons_spellbooks:ancient_knowledge_fragment", "cobblecrown:essence_lich", "minecraft:echo_shard"
+      ]
+    },
+    "dialga": {
+      "name": "Dialga",
+      "item": "cobblecrown:temporal_orb",
+      "types": ["steel", "dragon"],
+      "offerings": [
+        "cobblecrown:essence_the_harbinger", "cobblemon:metal_coat", "cobblemon:metal_coat",
+        "create:precision_mechanism", "irons_spellbooks:cooldown_rune", "mega_showdown:adamant_orb",
+        "cobblemon:steel_gem", "cobblemon:dragon_gem",
+        "cobblecrown:steel_spirit_stone", "cobblecrown:steel_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone",
+        "irons_spellbooks:mithril_ingot", "cobblemon:dragon_fang", "cobblecrown:essence_ender_guardian", "minecraft:nether_star"
+      ],
+      "caught": ["uxie", "mesprit", "azelf"]
+    },
+    "palkia": {
+      "name": "Palkia",
+      "item": "cobblecrown:spatial_orb",
+      "types": ["water", "dragon"],
+      "offerings": [
+        "cobblecrown:essence_ender_guardian", "cobblemon:mystic_water", "cobblemon:mystic_water",
+        "minecraft:ender_pearl", "irons_spellbooks:ender_rune", "mega_showdown:lustrous_orb",
+        "cobblemon:water_gem", "cobblemon:dragon_gem",
+        "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone",
+        "minecraft:heart_of_the_sea", "cobblemon:dragon_fang", "cobblecrown:essence_the_leviathan", "minecraft:nether_star"
+      ],
+      "caught": ["uxie", "mesprit", "azelf"]
+    },
+    "giratina": {
+      "name": "Giratina",
+      "item": "cobblecrown:distortion_orb",
+      "types": ["ghost", "dragon"],
+      "offerings": [
+        "cobblecrown:essence_dead_king", "cobblemon:dusk_stone", "cobblemon:dusk_stone", "cataclysm:void_core",
+        "irons_spellbooks:blood_rune", "mega_showdown:griseous_orb", "cobblemon:ghost_gem",
+        "cobblemon:dragon_gem",
+        "cobblecrown:ghost_spirit_stone", "cobblecrown:ghost_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone",
+        "minecraft:ghast_tear", "minecraft:dragon_breath", "cobblecrown:essence_ender_guardian", "minecraft:nether_star"
+      ],
+      "caught": ["dialga", "palkia"]
+    },
+    "heatran": {
+      "name": "Heatran",
+      "item": "cobblecrown:magma_stone",
+      "types": ["fire", "steel"],
+      "offerings": [
+        "cobblecrown:essence_gauntlet", "cobblemon:heat_rock", "cobblemon:heat_rock", "cobblemon:metal_coat",
+        "irons_spellbooks:fire_rune", "irons_spellbooks:fire_rune", "cobblemon:fire_gem",
+        "cobblemon:steel_gem",
+        "cobblecrown:fire_spirit_stone", "cobblecrown:fire_spirit_stone", "cobblecrown:steel_spirit_stone", "cobblecrown:steel_spirit_stone",
+        "cobblemon:charcoal_stick", "minecraft:netherite_scrap", "cobblecrown:essence_the_harbinger", "minecraft:echo_shard"
+      ]
+    },
+    "regigigas": {
+      "name": "Regigigas",
+      "item": "cobblecrown:colossus_tablet",
+      "types": ["normal"],
+      "offerings": [
+        "cobblecrown:essence_netherite_monstrosity", "cobblemon:hard_stone", "cobblemon:hard_stone",
+        "create:sturdy_sheet", "irons_spellbooks:protection_rune", "irons_spellbooks:protection_rune",
+        "cobblemon:normal_gem", "cobblemon:normal_gem",
+        "cobblecrown:normal_spirit_stone", "cobblecrown:normal_spirit_stone", "cobblecrown:normal_spirit_stone", "cobblecrown:normal_spirit_stone",
+        "minecraft:golden_apple", "cobblemon:silk_scarf", "cobblecrown:essence_wilden_boss", "minecraft:nether_star"
+      ],
+      "caught": ["regirock", "regice", "registeel"]
+    },
+    "cresselia": {
+      "name": "Cresselia",
+      "item": "cobblecrown:lunar_wing",
+      "types": ["psychic"],
+      "offerings": [
+        "cobblecrown:essence_lich", "cobblemon:moon_stone", "cobblemon:moon_stone", "cobblemon:swift_feather",
+        "irons_spellbooks:holy_rune", "irons_spellbooks:holy_rune", "cobblemon:psychic_gem",
+        "cobblemon:psychic_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "ars_nouveau:conjuration_essence", "cobblemon:twisted_spoon", "cobblecrown:essence_ender_guardian", "minecraft:echo_shard"
+      ],
+      "when": "full_moon"
+    },
+    "darkrai": {
+      "name": "Darkrai",
+      "item": "cobblecrown:member_card",
+      "types": ["dark"],
+      "offerings": [
+        "cobblecrown:essence_dead_king", "cobblemon:dusk_stone", "cobblemon:dusk_stone",
+        "minecraft:phantom_membrane", "irons_spellbooks:blood_rune", "irons_spellbooks:blood_rune",
+        "cobblemon:dark_gem", "cobblemon:dark_gem",
+        "cobblecrown:dark_spirit_stone", "cobblecrown:dark_spirit_stone", "cobblecrown:dark_spirit_stone", "cobblecrown:dark_spirit_stone",
+        "cobblemon:black_glasses", "minecraft:crying_obsidian", "cobblecrown:essence_obsidilith", "minecraft:echo_shard"
+      ],
+      "when": "new_moon"
+    },
+    "manaphy": {
+      "name": "Manaphy",
+      "item": "cobblecrown:sea_temple_egg",
+      "types": ["water"],
+      "offerings": [
+        "cobblecrown:essence_scylla", "cobblemon:mystic_water", "cobblemon:mystic_water",
+        "minecraft:nautilus_shell", "irons_spellbooks:holy_rune", "irons_spellbooks:holy_rune",
+        "cobblemon:water_gem", "cobblemon:water_gem",
+        "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone",
+        "minecraft:heart_of_the_sea", "cobblemon:prism_scale", "cobblecrown:essence_the_leviathan", "minecraft:echo_shard"
+      ]
+    },
+    "phione": {
+      "name": "Phione",
+      "item": "cobblecrown:drifting_egg",
+      "types": ["water"],
+      "offerings": [
+        "cobblecrown:essence_frostmaw", "cobblemon:mystic_water", "cobblemon:mystic_water", "minecraft:kelp",
+        "irons_spellbooks:nature_rune", "irons_spellbooks:nature_rune", "cobblemon:water_gem",
+        "cobblemon:water_gem",
+        "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone",
+        "minecraft:nautilus_shell", "cobblemon:prism_scale", "cobblecrown:essence_the_leviathan", "minecraft:nether_star"
+      ],
+      "caught": ["manaphy"]
+    },
+    "shaymin": {
+      "name": "Shaymin",
+      "item": "cobblecrown:gratitude_bouquet",
+      "types": ["grass"],
+      "offerings": [
+        "cobblecrown:essence_void_blossom", "cobblemon:leaf_stone", "cobblemon:leaf_stone",
+        "minecraft:pink_tulip", "irons_spellbooks:nature_rune", "irons_spellbooks:nature_rune",
+        "cobblemon:grass_gem", "cobblemon:grass_gem",
+        "cobblecrown:grass_spirit_stone", "cobblecrown:grass_spirit_stone", "cobblecrown:grass_spirit_stone", "cobblecrown:grass_spirit_stone",
+        "cobblemon:miracle_seed", "minecraft:spore_blossom", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ]
+    },
+    "arceus": {
+      "name": "Arceus",
+      "item": "cobblecrown:azure_flute",
+      "types": ["normal"],
+      "offerings": [
+        "cobblecrown:essence_wilden_boss", "cobblemon:shiny_stone", "cobblemon:shiny_stone",
+        "minecraft:nether_star", "irons_spellbooks:holy_rune", "irons_spellbooks:holy_rune",
+        "cobblemon:normal_gem", "cobblemon:normal_gem",
+        "cobblecrown:normal_spirit_stone", "cobblecrown:normal_spirit_stone", "cobblecrown:normal_spirit_stone", "cobblecrown:normal_spirit_stone",
+        "minecraft:golden_apple", "irons_spellbooks:arcane_ingot", "cobblecrown:essence_sculptor", "minecraft:nether_star"
+      ],
+      "caught": ["dialga", "palkia", "giratina"]
+    },
+    "victini": {
+      "name": "Victini",
+      "item": "cobblecrown:liberty_pass",
+      "types": ["psychic", "fire"],
+      "offerings": [
+        "cobblecrown:essence_umvuthi", "cobblemon:fire_stone", "cobblemon:fire_stone",
+        "minecraft:blaze_powder", "irons_spellbooks:fire_rune", "irons_spellbooks:fire_rune",
+        "cobblemon:psychic_gem", "cobblemon:fire_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:fire_spirit_stone", "cobblecrown:fire_spirit_stone",
+        "ars_nouveau:conjuration_essence", "irons_spellbooks:cinder_essence", "cobblecrown:essence_ignis", "minecraft:echo_shard"
+      ]
+    },
+    "cobalion": {
+      "name": "Cobalion",
+      "item": "cobblecrown:iron_will_crest",
+      "types": ["steel", "fighting"],
+      "offerings": [
+        "cobblecrown:essence_ferrous_wroughtnaut", "cobblemon:metal_coat", "cobblemon:metal_coat",
+        "create:sturdy_sheet", "irons_spellbooks:protection_rune", "irons_spellbooks:protection_rune",
+        "cobblemon:steel_gem", "cobblemon:fighting_gem",
+        "cobblecrown:steel_spirit_stone", "cobblecrown:steel_spirit_stone", "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone",
+        "irons_spellbooks:mithril_ingot", "cobblemon:black_belt", "cobblecrown:essence_gauntlet", "minecraft:echo_shard"
+      ]
+    },
+    "terrakion": {
+      "name": "Terrakion",
+      "item": "cobblecrown:cavern_crest",
+      "types": ["rock", "fighting"],
+      "offerings": [
+        "cobblecrown:essence_sculptor", "cobblemon:hard_stone", "cobblemon:hard_stone",
+        "ars_nouveau:earth_essence", "irons_spellbooks:protection_rune", "irons_spellbooks:protection_rune",
+        "cobblemon:rock_gem", "cobblemon:fighting_gem",
+        "cobblecrown:rock_spirit_stone", "cobblecrown:rock_spirit_stone", "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone",
+        "minecraft:obsidian", "cobblemon:black_belt", "cobblecrown:essence_ferrous_wroughtnaut", "minecraft:echo_shard"
+      ]
+    },
+    "virizion": {
+      "name": "Virizion",
+      "item": "cobblecrown:grassland_crest",
+      "types": ["grass", "fighting"],
+      "offerings": [
+        "cobblecrown:essence_void_blossom", "cobblemon:leaf_stone", "cobblemon:leaf_stone",
+        "ars_nouveau:air_essence", "irons_spellbooks:nature_rune", "irons_spellbooks:nature_rune",
+        "cobblemon:grass_gem", "cobblemon:fighting_gem",
+        "cobblecrown:grass_spirit_stone", "cobblecrown:grass_spirit_stone", "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone",
+        "minecraft:glistering_melon_slice", "cobblemon:razor_claw", "cobblecrown:essence_ferrous_wroughtnaut", "minecraft:echo_shard"
+      ]
+    },
+    "keldeo": {
+      "name": "Keldeo",
+      "item": "cobblecrown:resolute_blade",
+      "types": ["water", "fighting"],
+      "offerings": [
+        "cobblecrown:essence_scylla", "cobblemon:mystic_water", "cobblemon:mystic_water",
+        "ars_nouveau:water_essence", "irons_spellbooks:ice_rune", "irons_spellbooks:ice_rune",
+        "cobblemon:water_gem", "cobblemon:fighting_gem",
+        "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone", "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone",
+        "cobblemon:prism_scale", "cobblemon:razor_claw", "cobblecrown:essence_ferrous_wroughtnaut", "minecraft:nether_star"
+      ],
+      "caught": ["cobalion", "terrakion", "virizion"]
+    },
+    "tornadus": {
+      "name": "Tornadus",
+      "item": "cobblecrown:cyclone_incense",
+      "types": ["flying"],
+      "offerings": [
+        "cobblecrown:essence_wilden_boss", "cobblemon:swift_feather", "cobblemon:swift_feather",
+        "ars_nouveau:air_essence", "irons_spellbooks:evocation_rune", "irons_spellbooks:evocation_rune",
+        "cobblemon:flying_gem", "cobblemon:flying_gem",
+        "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "ars_nouveau:wilden_wing", "cobblemon:sharp_beak", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ],
+      "when": "rain"
+    },
+    "thundurus": {
+      "name": "Thundurus",
+      "item": "cobblecrown:tempest_incense",
+      "types": ["electric", "flying"],
+      "offerings": [
+        "cobblecrown:essence_the_harbinger", "cobblemon:thunder_stone", "cobblemon:thunder_stone",
+        "ars_nouveau:air_essence", "irons_spellbooks:lightning_rune", "irons_spellbooks:lightning_rune",
+        "cobblemon:electric_gem", "cobblemon:flying_gem",
+        "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "minecraft:lightning_rod", "minecraft:phantom_membrane", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ],
+      "when": "thunder"
+    },
+    "landorus": {
+      "name": "Landorus",
+      "item": "cobblecrown:harvest_incense",
+      "types": ["ground", "flying"],
+      "offerings": [
+        "cobblecrown:essence_ancient_remnant", "cobblemon:hard_stone", "cobblemon:hard_stone",
+        "ars_nouveau:earth_essence", "irons_spellbooks:nature_rune", "irons_spellbooks:nature_rune",
+        "cobblemon:ground_gem", "cobblemon:flying_gem",
+        "cobblecrown:ground_spirit_stone", "cobblecrown:ground_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "cobblemon:soft_sand", "cobblemon:sharp_beak", "cobblecrown:essence_umvuthi", "minecraft:nether_star"
+      ],
+      "caught": ["tornadus", "thundurus"]
+    },
+    "reshiram": {
+      "name": "Reshiram",
+      "item": "cobblecrown:light_stone",
+      "types": ["dragon", "fire"],
+      "offerings": [
+        "cobblecrown:essence_ignis", "cobblemon:dragon_scale", "cobblemon:dragon_scale",
+        "minecraft:fire_charge", "irons_spellbooks:holy_rune", "irons_spellbooks:holy_rune",
+        "cobblemon:dragon_gem", "cobblemon:fire_gem",
+        "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:fire_spirit_stone", "cobblecrown:fire_spirit_stone",
+        "minecraft:dragon_breath", "cobblemon:charcoal_stick", "cobblecrown:essence_fire_boss", "minecraft:echo_shard"
+      ],
+      "when": "day"
+    },
+    "zekrom": {
+      "name": "Zekrom",
+      "item": "cobblecrown:dark_stone",
+      "types": ["dragon", "electric"],
+      "offerings": [
+        "cobblecrown:essence_the_harbinger", "cobblemon:dragon_scale", "cobblemon:dragon_scale",
+        "minecraft:lightning_rod", "irons_spellbooks:lightning_rune", "irons_spellbooks:lightning_rune",
+        "cobblemon:dragon_gem", "cobblemon:electric_gem",
+        "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone",
+        "ars_nouveau:wilden_horn", "cobblemon:magnet", "cobblecrown:essence_scylla", "minecraft:echo_shard"
+      ],
+      "when": "night"
+    },
+    "kyurem": {
+      "name": "Kyurem",
+      "item": "cobblecrown:boundary_shard",
+      "types": ["dragon", "ice"],
+      "offerings": [
+        "cobblecrown:essence_frostmaw", "cobblemon:never_melt_ice", "cobblemon:never_melt_ice",
+        "cobblemon:dragon_scale", "irons_spellbooks:ice_rune", "irons_spellbooks:ice_rune",
+        "cobblemon:dragon_gem", "cobblemon:ice_gem",
+        "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:ice_spirit_stone", "cobblecrown:ice_spirit_stone",
+        "cobblemon:dragon_fang", "minecraft:blue_ice", "cobblecrown:essence_maledictus", "minecraft:nether_star"
+      ],
+      "caught": ["reshiram", "zekrom"]
+    },
+    "meloetta": {
+      "name": "Meloetta",
+      "item": "cobblecrown:relic_song",
+      "types": ["normal", "psychic"],
+      "offerings": [
+        "cobblecrown:essence_lich", "cobblemon:soothe_bell", "cobblemon:soothe_bell",
+        "minecraft:music_disc_cat", "irons_spellbooks:evocation_rune", "irons_spellbooks:evocation_rune",
+        "cobblemon:normal_gem", "cobblemon:psychic_gem",
+        "cobblecrown:normal_spirit_stone", "cobblecrown:normal_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "minecraft:golden_apple", "ars_nouveau:conjuration_essence", "cobblecrown:essence_ender_guardian", "minecraft:echo_shard"
+      ]
+    },
+    "genesect": {
+      "name": "Genesect",
+      "item": "cobblecrown:plasma_cassette",
+      "types": ["bug", "steel"],
+      "offerings": [
+        "cobblecrown:essence_the_harbinger", "cobblemon:metal_coat", "cobblemon:metal_coat",
+        "create:precision_mechanism", "irons_spellbooks:lightning_rune", "irons_spellbooks:lightning_rune",
+        "cobblemon:bug_gem", "cobblemon:steel_gem",
+        "cobblecrown:bug_spirit_stone", "cobblecrown:bug_spirit_stone", "cobblecrown:steel_spirit_stone", "cobblecrown:steel_spirit_stone",
+        "ars_nouveau:wilden_spike", "minecraft:netherite_scrap", "cobblecrown:essence_netherite_monstrosity", "minecraft:echo_shard"
+      ]
+    },
+    "xerneas": {
+      "name": "Xerneas",
+      "item": "cobblecrown:sapling_of_life",
+      "types": ["fairy"],
+      "offerings": [
+        "cobblecrown:essence_void_blossom", "cobblemon:fairy_feather", "cobblemon:fairy_feather",
+        "ars_nouveau:abjuration_essence", "irons_spellbooks:nature_rune", "irons_spellbooks:nature_rune",
+        "cobblemon:fairy_gem", "cobblemon:fairy_gem",
+        "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone",
+        "cobblemon:sachet", "cobblemon:whipped_dream", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ],
+      "when": "day"
+    },
+    "yveltal": {
+      "name": "Yveltal",
+      "item": "cobblecrown:cocoon_of_ruin",
+      "types": ["dark", "flying"],
+      "offerings": [
+        "cobblecrown:essence_dead_king", "cobblemon:dusk_stone", "cobblemon:dusk_stone",
+        "minecraft:wither_rose", "irons_spellbooks:blood_rune", "irons_spellbooks:blood_rune",
+        "cobblemon:dark_gem", "cobblemon:flying_gem",
+        "cobblecrown:dark_spirit_stone", "cobblecrown:dark_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "minecraft:crying_obsidian", "cobblemon:sharp_beak", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ],
+      "when": "night"
+    },
+    "zygarde": {
+      "name": "Zygarde",
+      "item": "cobblecrown:order_core",
+      "types": ["dragon", "ground"],
+      "offerings": [
+        "cobblecrown:essence_obsidilith", "cobblemon:dragon_scale", "cobblemon:dragon_scale",
+        "ars_nouveau:earth_essence", "irons_spellbooks:arcane_rune", "irons_spellbooks:arcane_rune",
+        "cobblemon:dragon_gem", "cobblemon:ground_gem",
+        "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:ground_spirit_stone", "cobblecrown:ground_spirit_stone",
+        "ars_nouveau:wilden_horn", "minecraft:ancient_debris", "cobblecrown:essence_ancient_remnant", "minecraft:nether_star"
+      ],
+      "caught": ["xerneas", "yveltal"]
+    },
+    "diancie": {
+      "name": "Diancie",
+      "item": "cobblecrown:heart_diamond",
+      "types": ["rock", "fairy"],
+      "offerings": [
+        "cobblecrown:essence_sculptor", "cobblemon:shiny_stone", "cobblemon:shiny_stone", "minecraft:diamond",
+        "irons_spellbooks:holy_rune", "irons_spellbooks:holy_rune", "cobblemon:rock_gem",
+        "cobblemon:fairy_gem",
+        "cobblecrown:rock_spirit_stone", "cobblecrown:rock_spirit_stone", "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone",
+        "cobblemon:hard_stone", "cobblemon:whipped_dream", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ]
+    },
+    "hoopa": {
+      "name": "Hoopa",
+      "item": "cobblecrown:djinn_ring",
+      "types": ["psychic", "ghost"],
+      "offerings": [
+        "cobblecrown:essence_ender_guardian", "cobblemon:dusk_stone", "cobblemon:dusk_stone",
+        "minecraft:ender_eye", "irons_spellbooks:ender_rune", "irons_spellbooks:ender_rune",
+        "cobblemon:psychic_gem", "cobblemon:ghost_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:ghost_spirit_stone", "cobblecrown:ghost_spirit_stone",
+        "irons_spellbooks:ancient_knowledge_fragment", "minecraft:ghast_tear", "cobblecrown:essence_maledictus", "minecraft:echo_shard"
+      ]
+    },
+    "volcanion": {
+      "name": "Volcanion",
+      "item": "cobblecrown:steam_core",
+      "types": ["fire", "water"],
+      "offerings": [
+        "cobblecrown:essence_fire_boss", "cobblemon:heat_rock", "cobblemon:heat_rock",
+        "cobblemon:mystic_water", "irons_spellbooks:fire_rune", "irons_spellbooks:fire_rune",
+        "cobblemon:fire_gem", "cobblemon:water_gem",
+        "cobblecrown:fire_spirit_stone", "cobblecrown:fire_spirit_stone", "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone",
+        "irons_spellbooks:cinder_essence", "minecraft:nautilus_shell", "cobblecrown:essence_the_leviathan", "minecraft:echo_shard"
+      ]
+    },
+    "typenull": {
+      "name": "Type: Null",
+      "item": "cobblecrown:rks_core",
+      "types": ["normal"],
+      "offerings": [
+        "cobblecrown:essence_the_harbinger", "cobblemon:metal_coat", "cobblemon:metal_coat",
+        "ars_nouveau:manipulation_essence", "irons_spellbooks:arcane_rune", "irons_spellbooks:arcane_rune",
+        "cobblemon:normal_gem", "cobblemon:normal_gem",
+        "cobblecrown:normal_spirit_stone", "cobblecrown:normal_spirit_stone", "cobblecrown:normal_spirit_stone", "cobblecrown:normal_spirit_stone",
+        "cobblemon:silk_scarf", "irons_spellbooks:arcane_ingot", "cobblecrown:essence_wilden_boss", "minecraft:echo_shard"
+      ]
+    },
+    "tapukoko": {
+      "name": "Tapu Koko",
+      "item": "cobblecrown:melemele_totem",
+      "types": ["electric", "fairy"],
+      "offerings": [
+        "cobblecrown:essence_umvuthi", "cobblemon:thunder_stone", "cobblemon:thunder_stone",
+        "cobblemon:fairy_feather", "irons_spellbooks:lightning_rune", "irons_spellbooks:lightning_rune",
+        "cobblemon:electric_gem", "cobblemon:fairy_gem",
+        "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone", "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone",
+        "cobblemon:electirizer", "cobblemon:sachet", "cobblecrown:essence_lich", "minecraft:echo_shard"
+      ]
+    },
+    "tapulele": {
+      "name": "Tapu Lele",
+      "item": "cobblecrown:akala_totem",
+      "types": ["psychic", "fairy"],
+      "offerings": [
+        "cobblecrown:essence_void_blossom", "cobblemon:twisted_spoon", "cobblemon:twisted_spoon",
+        "cobblemon:fairy_feather", "irons_spellbooks:evocation_rune", "irons_spellbooks:evocation_rune",
+        "cobblemon:psychic_gem", "cobblemon:fairy_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone",
+        "irons_spellbooks:ancient_knowledge_fragment", "cobblemon:whipped_dream", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ]
+    },
+    "tapubulu": {
+      "name": "Tapu Bulu",
+      "item": "cobblecrown:ulaula_totem",
+      "types": ["grass", "fairy"],
+      "offerings": [
+        "cobblecrown:essence_ancient_remnant", "cobblemon:leaf_stone", "cobblemon:leaf_stone",
+        "cobblemon:fairy_feather", "irons_spellbooks:nature_rune", "irons_spellbooks:nature_rune",
+        "cobblemon:grass_gem", "cobblemon:fairy_gem",
+        "cobblecrown:grass_spirit_stone", "cobblecrown:grass_spirit_stone", "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone",
+        "cobblemon:miracle_seed", "cobblemon:whipped_dream", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ]
+    },
+    "tapufini": {
+      "name": "Tapu Fini",
+      "item": "cobblecrown:poni_totem",
+      "types": ["water", "fairy"],
+      "offerings": [
+        "cobblecrown:essence_scylla", "cobblemon:mystic_water", "cobblemon:mystic_water",
+        "cobblemon:fairy_feather", "irons_spellbooks:holy_rune", "irons_spellbooks:holy_rune",
+        "cobblemon:water_gem", "cobblemon:fairy_gem",
+        "cobblecrown:water_spirit_stone", "cobblecrown:water_spirit_stone", "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone",
+        "minecraft:heart_of_the_sea", "minecraft:amethyst_cluster", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ]
+    },
+    "cosmog": {
+      "name": "Cosmog",
+      "item": "cobblecrown:nebula_fragment",
+      "types": ["psychic"],
+      "offerings": [
+        "cobblecrown:essence_obsidilith", "cobblemon:moon_stone", "cobblemon:moon_stone",
+        "minecraft:glowstone", "irons_spellbooks:arcane_rune", "irons_spellbooks:arcane_rune",
+        "cobblemon:psychic_gem", "cobblemon:psychic_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "ars_nouveau:conjuration_essence", "irons_spellbooks:ancient_knowledge_fragment", "cobblecrown:essence_lich", "minecraft:echo_shard"
+      ],
+      "when": "clear_night"
+    },
+    "necrozma": {
+      "name": "Necrozma",
+      "item": "cobblecrown:prism_core",
+      "types": ["psychic"],
+      "offerings": [
+        "cobblecrown:essence_ender_guardian", "cobblemon:dusk_stone", "cobblemon:dusk_stone",
+        "minecraft:prismarine_crystals", "irons_spellbooks:ender_rune", "irons_spellbooks:ender_rune",
+        "cobblemon:psychic_gem", "cobblemon:psychic_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "ars_nouveau:conjuration_essence", "irons_spellbooks:ancient_knowledge_fragment", "cobblecrown:essence_lich", "minecraft:nether_star"
+      ],
+      "caught": ["solgaleo", "lunala"]
+    },
+    "magearna": {
+      "name": "Magearna",
+      "item": "cobblecrown:soul_heart",
+      "types": ["steel", "fairy"],
+      "offerings": [
+        "cobblecrown:essence_maledictus", "cobblemon:fairy_feather", "cobblemon:fairy_feather",
+        "create:precision_mechanism", "irons_spellbooks:holy_rune", "irons_spellbooks:holy_rune",
+        "cobblemon:steel_gem", "cobblemon:fairy_gem",
+        "cobblecrown:steel_spirit_stone", "cobblecrown:steel_spirit_stone", "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone",
+        "cobblemon:metal_coat", "cobblemon:whipped_dream", "cobblecrown:essence_umvuthi", "minecraft:nether_star"
+      ],
+      "caught": ["volcanion"]
+    },
+    "marshadow": {
+      "name": "Marshadow",
+      "item": "cobblecrown:shadow_fragment",
+      "types": ["fighting", "ghost"],
+      "offerings": [
+        "cobblecrown:essence_dead_king", "cobblemon:dusk_stone", "cobblemon:dusk_stone",
+        "minecraft:phantom_membrane", "irons_spellbooks:blood_rune", "irons_spellbooks:blood_rune",
+        "cobblemon:fighting_gem", "cobblemon:ghost_gem",
+        "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone", "cobblecrown:ghost_spirit_stone", "cobblecrown:ghost_spirit_stone",
+        "cobblemon:razor_claw", "minecraft:ghast_tear", "cobblecrown:essence_maledictus", "minecraft:echo_shard"
+      ],
+      "when": "night"
+    },
+    "zeraora": {
+      "name": "Zeraora",
+      "item": "cobblecrown:volt_fang",
+      "types": ["electric"],
+      "offerings": [
+        "cobblecrown:essence_ferrous_wroughtnaut", "cobblemon:thunder_stone", "cobblemon:thunder_stone",
+        "minecraft:lightning_rod", "irons_spellbooks:lightning_rune", "irons_spellbooks:lightning_rune",
+        "cobblemon:electric_gem", "cobblemon:electric_gem",
+        "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone",
+        "cobblemon:electirizer", "cobblemon:magnet", "cobblecrown:essence_the_harbinger", "minecraft:echo_shard"
+      ],
+      "when": "thunder"
+    },
+    "meltan": {
+      "name": "Meltan",
+      "item": "cobblecrown:mystery_box",
+      "types": ["steel"],
+      "offerings": [
+        "cobblecrown:essence_netherite_monstrosity", "cobblemon:metal_coat", "cobblemon:metal_coat",
+        "create:andesite_alloy", "irons_spellbooks:arcane_rune", "irons_spellbooks:arcane_rune",
+        "cobblemon:steel_gem", "cobblemon:steel_gem",
+        "cobblecrown:steel_spirit_stone", "cobblecrown:steel_spirit_stone", "cobblecrown:steel_spirit_stone", "cobblecrown:steel_spirit_stone",
+        "irons_spellbooks:mithril_ingot", "minecraft:netherite_scrap", "cobblecrown:essence_the_harbinger", "minecraft:echo_shard"
+      ]
+    },
+    "zacian": {
+      "name": "Zacian",
+      "item": "cobblecrown:faded_sword",
+      "types": ["fairy"],
+      "offerings": [
+        "cobblecrown:essence_maledictus", "cobblemon:fairy_feather", "cobblemon:fairy_feather",
+        "minecraft:iron_sword", "irons_spellbooks:holy_rune", "irons_spellbooks:holy_rune",
+        "cobblemon:fairy_gem", "cobblemon:fairy_gem",
+        "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone",
+        "cobblemon:whipped_dream", "minecraft:amethyst_cluster", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ],
+      "when": "day"
+    },
+    "zamazenta": {
+      "name": "Zamazenta",
+      "item": "cobblecrown:faded_shield",
+      "types": ["fighting"],
+      "offerings": [
+        "cobblecrown:essence_gauntlet", "cobblemon:metal_coat", "cobblemon:metal_coat", "minecraft:shield",
+        "irons_spellbooks:protection_rune", "irons_spellbooks:protection_rune", "cobblemon:fighting_gem",
+        "cobblemon:fighting_gem",
+        "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone",
+        "minecraft:golden_apple", "cobblemon:black_belt", "cobblecrown:essence_ferrous_wroughtnaut", "minecraft:echo_shard"
+      ],
+      "when": "night"
+    },
+    "eternatus": {
+      "name": "Eternatus",
+      "item": "cobblecrown:eternal_core",
+      "types": ["poison", "dragon"],
+      "offerings": [
+        "cobblecrown:essence_ender_guardian", "cobblemon:dragon_scale", "cobblemon:dragon_scale",
+        "minecraft:dragon_breath", "irons_spellbooks:blood_rune", "irons_spellbooks:blood_rune",
+        "cobblemon:poison_gem", "cobblemon:dragon_gem",
+        "cobblecrown:poison_spirit_stone", "cobblecrown:poison_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone",
+        "irons_spellbooks:blood_vial", "cobblemon:dragon_fang", "cobblecrown:essence_the_leviathan", "minecraft:nether_star"
+      ],
+      "caught": ["zacian", "zamazenta"]
+    },
+    "kubfu": {
+      "name": "Kubfu",
+      "item": "cobblecrown:dojo_scroll",
+      "types": ["fighting"],
+      "offerings": [
+        "cobblecrown:essence_sculptor", "cobblemon:black_belt", "cobblemon:black_belt", "minecraft:bamboo",
+        "irons_spellbooks:evocation_rune", "irons_spellbooks:evocation_rune", "cobblemon:fighting_gem",
+        "cobblemon:fighting_gem",
+        "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone",
+        "cobblemon:razor_claw", "minecraft:golden_apple", "cobblecrown:essence_ferrous_wroughtnaut", "minecraft:echo_shard"
+      ]
+    },
+    "zarude": {
+      "name": "Zarude",
+      "item": "cobblecrown:vine_cloak",
+      "types": ["dark", "grass"],
+      "offerings": [
+        "cobblecrown:essence_wilden_boss", "cobblemon:leaf_stone", "cobblemon:leaf_stone", "minecraft:vine",
+        "irons_spellbooks:nature_rune", "irons_spellbooks:nature_rune", "cobblemon:dark_gem",
+        "cobblemon:grass_gem",
+        "cobblecrown:dark_spirit_stone", "cobblecrown:dark_spirit_stone", "cobblecrown:grass_spirit_stone", "cobblecrown:grass_spirit_stone",
+        "minecraft:crying_obsidian", "minecraft:glistering_melon_slice", "cobblecrown:essence_void_blossom", "minecraft:echo_shard"
+      ]
+    },
+    "regieleki": {
+      "name": "Regieleki",
+      "item": "cobblecrown:electric_tablet",
+      "types": ["electric"],
+      "offerings": [
+        "cobblecrown:essence_the_harbinger", "cobblemon:thunder_stone", "cobblemon:thunder_stone",
+        "minecraft:redstone_block", "irons_spellbooks:lightning_rune", "irons_spellbooks:lightning_rune",
+        "cobblemon:electric_gem", "cobblemon:electric_gem",
+        "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone",
+        "cobblemon:magnet", "cobblemon:electirizer", "cobblecrown:essence_scylla", "minecraft:nether_star"
+      ],
+      "caught": ["regirock", "regice", "registeel"],
+      "when": "thunder"
+    },
+    "regidrago": {
+      "name": "Regidrago",
+      "item": "cobblecrown:dragon_tablet",
+      "types": ["dragon"],
+      "offerings": [
+        "cobblecrown:essence_ignis", "cobblemon:dragon_scale", "cobblemon:dragon_scale",
+        "minecraft:dragon_breath", "irons_spellbooks:fire_rune", "irons_spellbooks:fire_rune",
+        "cobblemon:dragon_gem", "cobblemon:dragon_gem",
+        "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone",
+        "ars_nouveau:wilden_horn", "cobblemon:dragon_fang", "cobblecrown:essence_ender_guardian", "minecraft:nether_star"
+      ],
+      "caught": ["regirock", "regice", "registeel"]
+    },
+    "glastrier": {
+      "name": "Glastrier",
+      "item": "cobblecrown:iceroot_carrot",
+      "types": ["ice"],
+      "offerings": [
+        "cobblecrown:essence_frostmaw", "cobblemon:never_melt_ice", "cobblemon:never_melt_ice",
+        "minecraft:golden_carrot", "irons_spellbooks:ice_rune", "irons_spellbooks:ice_rune",
+        "cobblemon:ice_gem", "cobblemon:ice_gem",
+        "cobblecrown:ice_spirit_stone", "cobblecrown:ice_spirit_stone", "cobblecrown:ice_spirit_stone", "cobblecrown:ice_spirit_stone",
+        "cobblemon:ice_stone", "minecraft:blue_ice", "cobblecrown:essence_maledictus", "minecraft:echo_shard"
+      ]
+    },
+    "spectrier": {
+      "name": "Spectrier",
+      "item": "cobblecrown:shaderoot_carrot",
+      "types": ["ghost"],
+      "offerings": [
+        "cobblecrown:essence_dead_king", "cobblemon:dusk_stone", "cobblemon:dusk_stone",
+        "minecraft:golden_carrot", "irons_spellbooks:blood_rune", "irons_spellbooks:blood_rune",
+        "cobblemon:ghost_gem", "cobblemon:ghost_gem",
+        "cobblecrown:ghost_spirit_stone", "cobblecrown:ghost_spirit_stone", "cobblecrown:ghost_spirit_stone", "cobblecrown:ghost_spirit_stone",
+        "cobblemon:spell_tag", "minecraft:ghast_tear", "cobblecrown:essence_maledictus", "minecraft:echo_shard"
+      ],
+      "when": "night"
+    },
+    "calyrex": {
+      "name": "Calyrex",
+      "item": "cobblecrown:wooden_crown",
+      "types": ["psychic", "grass"],
+      "offerings": [
+        "cobblecrown:essence_maledictus", "cobblemon:leaf_stone", "cobblemon:leaf_stone",
+        "cobblemon:twisted_spoon", "irons_spellbooks:arcane_rune", "irons_spellbooks:arcane_rune",
+        "cobblemon:psychic_gem", "cobblemon:grass_gem",
+        "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:grass_spirit_stone", "cobblecrown:grass_spirit_stone",
+        "irons_spellbooks:ancient_knowledge_fragment", "minecraft:glistering_melon_slice", "cobblecrown:essence_void_blossom", "minecraft:nether_star"
+      ],
+      "caught": ["glastrier", "spectrier"]
+    },
+    "enamorus": {
+      "name": "Enamorus",
+      "item": "cobblecrown:blossom_incense",
+      "types": ["fairy", "flying"],
+      "offerings": [
+        "cobblecrown:essence_umvuthi", "cobblemon:fairy_feather", "cobblemon:fairy_feather",
+        "minecraft:pink_petals", "irons_spellbooks:nature_rune", "irons_spellbooks:nature_rune",
+        "cobblemon:fairy_gem", "cobblemon:flying_gem",
+        "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone", "cobblecrown:flying_spirit_stone", "cobblecrown:flying_spirit_stone",
+        "minecraft:amethyst_cluster", "minecraft:phantom_membrane", "cobblecrown:essence_wilden_boss", "minecraft:nether_star"
+      ],
+      "caught": ["tornadus", "thundurus", "landorus"]
+    },
+    "wochien": {
+      "name": "Wo-Chien",
+      "item": "cobblecrown:purple_stake",
+      "types": ["dark", "grass"],
+      "offerings": [
+        "cobblecrown:essence_void_blossom", "cobblemon:dusk_stone", "cobblemon:dusk_stone",
+        "cobblemon:leaf_stone", "irons_spellbooks:nature_rune", "irons_spellbooks:nature_rune",
+        "cobblemon:dark_gem", "cobblemon:grass_gem",
+        "cobblecrown:dark_spirit_stone", "cobblecrown:dark_spirit_stone", "cobblecrown:grass_spirit_stone", "cobblecrown:grass_spirit_stone",
+        "cobblemon:black_glasses", "cobblemon:miracle_seed", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ]
+    },
+    "chienpao": {
+      "name": "Chien-Pao",
+      "item": "cobblecrown:yellow_stake",
+      "types": ["dark", "ice"],
+      "offerings": [
+        "cobblecrown:essence_frostmaw", "cobblemon:dusk_stone", "cobblemon:dusk_stone",
+        "cobblemon:never_melt_ice", "irons_spellbooks:ice_rune", "irons_spellbooks:ice_rune",
+        "cobblemon:dark_gem", "cobblemon:ice_gem",
+        "cobblecrown:dark_spirit_stone", "cobblecrown:dark_spirit_stone", "cobblecrown:ice_spirit_stone", "cobblecrown:ice_spirit_stone",
+        "minecraft:wither_rose", "irons_spellbooks:frozen_bone", "cobblecrown:essence_maledictus", "minecraft:echo_shard"
+      ]
+    },
+    "tinglu": {
+      "name": "Ting-Lu",
+      "item": "cobblecrown:green_stake",
+      "types": ["dark", "ground"],
+      "offerings": [
+        "cobblecrown:essence_ancient_remnant", "cobblemon:dusk_stone", "cobblemon:dusk_stone",
+        "cobblemon:hard_stone", "irons_spellbooks:protection_rune", "irons_spellbooks:protection_rune",
+        "cobblemon:dark_gem", "cobblemon:ground_gem",
+        "cobblecrown:dark_spirit_stone", "cobblecrown:dark_spirit_stone", "cobblecrown:ground_spirit_stone", "cobblecrown:ground_spirit_stone",
+        "minecraft:crying_obsidian", "ars_nouveau:earth_essence", "cobblecrown:essence_sculptor", "minecraft:echo_shard"
+      ]
+    },
+    "chiyu": {
+      "name": "Chi-Yu",
+      "item": "cobblecrown:blue_stake",
+      "types": ["dark", "fire"],
+      "offerings": [
+        "cobblecrown:essence_fire_boss", "cobblemon:dusk_stone", "cobblemon:dusk_stone",
+        "cobblemon:fire_stone", "irons_spellbooks:fire_rune", "irons_spellbooks:fire_rune",
+        "cobblemon:dark_gem", "cobblemon:fire_gem",
+        "cobblecrown:dark_spirit_stone", "cobblecrown:dark_spirit_stone", "cobblecrown:fire_spirit_stone", "cobblecrown:fire_spirit_stone",
+        "cobblemon:black_glasses", "cobblemon:magmarizer", "cobblecrown:essence_ignis", "minecraft:echo_shard"
+      ]
+    },
+    "koraidon": {
+      "name": "Koraidon",
+      "item": "cobblecrown:scarlet_book",
+      "types": ["fighting", "dragon"],
+      "offerings": [
+        "cobblecrown:essence_netherite_monstrosity", "cobblemon:dragon_scale", "cobblemon:dragon_scale",
+        "minecraft:bone_block", "irons_spellbooks:fire_rune", "irons_spellbooks:fire_rune",
+        "cobblemon:fighting_gem", "cobblemon:dragon_gem",
+        "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone",
+        "cobblemon:razor_claw", "ars_nouveau:wilden_horn", "cobblecrown:essence_ender_guardian", "minecraft:echo_shard"
+      ],
+      "when": "day"
+    },
+    "miraidon": {
+      "name": "Miraidon",
+      "item": "cobblecrown:violet_book",
+      "types": ["electric", "dragon"],
+      "offerings": [
+        "cobblecrown:essence_the_harbinger", "cobblemon:dragon_scale", "cobblemon:dragon_scale",
+        "create:electron_tube", "irons_spellbooks:lightning_rune", "irons_spellbooks:lightning_rune",
+        "cobblemon:electric_gem", "cobblemon:dragon_gem",
+        "cobblecrown:electric_spirit_stone", "cobblecrown:electric_spirit_stone", "cobblecrown:dragon_spirit_stone", "cobblecrown:dragon_spirit_stone",
+        "minecraft:lightning_rod", "ars_nouveau:wilden_horn", "cobblecrown:essence_ender_guardian", "minecraft:echo_shard"
+      ],
+      "when": "night"
+    },
+    "okidogi": {
+      "name": "Okidogi",
+      "item": "cobblecrown:chain_of_might",
+      "types": ["poison", "fighting"],
+      "offerings": [
+        "cobblecrown:essence_ferrous_wroughtnaut", "cobblemon:black_belt", "cobblemon:black_belt",
+        "cobblemon:poison_barb", "irons_spellbooks:blood_rune", "irons_spellbooks:blood_rune",
+        "cobblemon:poison_gem", "cobblemon:fighting_gem",
+        "cobblecrown:poison_spirit_stone", "cobblecrown:poison_spirit_stone", "cobblecrown:fighting_spirit_stone", "cobblecrown:fighting_spirit_stone",
+        "minecraft:dragon_breath", "cobblemon:razor_claw", "cobblecrown:essence_gauntlet", "minecraft:echo_shard"
+      ]
+    },
+    "munkidori": {
+      "name": "Munkidori",
+      "item": "cobblecrown:chain_of_mind",
+      "types": ["poison", "psychic"],
+      "offerings": [
+        "cobblecrown:essence_sculptor", "cobblemon:twisted_spoon", "cobblemon:twisted_spoon",
+        "cobblemon:poison_barb", "irons_spellbooks:arcane_rune", "irons_spellbooks:arcane_rune",
+        "cobblemon:poison_gem", "cobblemon:psychic_gem",
+        "cobblecrown:poison_spirit_stone", "cobblecrown:poison_spirit_stone", "cobblecrown:psychic_spirit_stone", "cobblecrown:psychic_spirit_stone",
+        "irons_spellbooks:blood_vial", "irons_spellbooks:ancient_knowledge_fragment", "cobblecrown:essence_lich", "minecraft:echo_shard"
+      ]
+    },
+    "fezandipiti": {
+      "name": "Fezandipiti",
+      "item": "cobblecrown:chain_of_charm",
+      "types": ["poison", "fairy"],
+      "offerings": [
+        "cobblecrown:essence_wilden_boss", "cobblemon:fairy_feather", "cobblemon:fairy_feather",
+        "cobblemon:poison_barb", "irons_spellbooks:evocation_rune", "irons_spellbooks:evocation_rune",
+        "cobblemon:poison_gem", "cobblemon:fairy_gem",
+        "cobblecrown:poison_spirit_stone", "cobblecrown:poison_spirit_stone", "cobblecrown:fairy_spirit_stone", "cobblecrown:fairy_spirit_stone",
+        "minecraft:dragon_breath", "cobblemon:whipped_dream", "cobblecrown:essence_umvuthi", "minecraft:echo_shard"
+      ]
+    },
+    "ogerpon": {
+      "name": "Ogerpon",
+      "item": "cobblecrown:festival_mask",
+      "types": ["grass"],
+      "offerings": [
+        "cobblecrown:essence_umvuthi", "cobblemon:leaf_stone", "cobblemon:leaf_stone", "minecraft:emerald",
+        "irons_spellbooks:nature_rune", "irons_spellbooks:nature_rune", "cobblemon:grass_gem",
+        "cobblemon:grass_gem",
+        "cobblecrown:grass_spirit_stone", "cobblecrown:grass_spirit_stone", "cobblecrown:grass_spirit_stone", "cobblecrown:grass_spirit_stone",
+        "cobblemon:miracle_seed", "minecraft:glistering_melon_slice", "cobblecrown:essence_void_blossom", "minecraft:nether_star"
+      ],
+      "caught": ["okidogi", "munkidori", "fezandipiti"]
+    },
+    "terapagos": {
+      "name": "Terapagos",
+      "item": "cobblecrown:stellar_shell",
+      "types": ["normal"],
+      "offerings": [
+        "cobblecrown:essence_obsidilith", "cobblemon:shiny_stone", "cobblemon:shiny_stone",
+        "minecraft:prismarine_crystals", "irons_spellbooks:arcane_rune", "irons_spellbooks:arcane_rune",
+        "cobblemon:normal_gem", "cobblemon:normal_gem",
+        "cobblecrown:normal_spirit_stone", "cobblecrown:normal_spirit_stone", "cobblecrown:normal_spirit_stone", "cobblecrown:normal_spirit_stone",
+        "minecraft:golden_apple", "cobblemon:silk_scarf", "cobblecrown:essence_wilden_boss", "minecraft:nether_star"
+      ],
+      "caught": ["koraidon", "miraidon"]
+    },
+    "pecharunt": {
+      "name": "Pecharunt",
+      "item": "cobblecrown:binding_mochi",
+      "types": ["poison", "ghost"],
+      "offerings": [
+        "cobblecrown:essence_dead_king", "cobblemon:dusk_stone", "cobblemon:dusk_stone",
+        "cobblemon:poison_barb", "irons_spellbooks:blood_rune", "irons_spellbooks:blood_rune",
+        "cobblemon:poison_gem", "cobblemon:ghost_gem",
+        "cobblecrown:poison_spirit_stone", "cobblecrown:poison_spirit_stone", "cobblecrown:ghost_spirit_stone", "cobblecrown:ghost_spirit_stone",
+        "irons_spellbooks:blood_vial", "minecraft:ghast_tear", "cobblecrown:essence_maledictus", "minecraft:nether_star"
+      ],
+      "caught": ["ogerpon"],
+      "when": "night"
+    }
+  }
+}

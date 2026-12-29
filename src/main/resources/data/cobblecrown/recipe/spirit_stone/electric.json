@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "spirit_stone",
+  "pattern": [
+    " S ",
+    "SGS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "cobblecrown:electric_soul"
+    },
+    "G": {
+      "item": "cobblemon:electric_gem"
+    }
+  },
+  "result": {
+    "id": "cobblecrown:electric_spirit_stone",
+    "count": 1
+  }
+}

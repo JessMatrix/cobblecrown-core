@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:never_melt_ice"
+    },
+    "A": {
+      "item": "minecraft:golden_carrot"
+    },
+    "C": {
+      "item": "cobblecrown:abyssal_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:ice_gem"
+    },
+    "H": {
+      "item": "cobblemon:ice_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:ice_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:iceroot_carrot"
+  }
+}

@@ -1,0 +1,17 @@
+// Players may fly only with Create Aeronautics or by riding Pokemon.
+// Reload with /cobblecrown reload unless a note says restart. Lines starting with // are comments.
+// Delete a setting to go back to its default. Delete the file to get a fresh copy.
+{
+  // Turn off to allow every kind of flight. Recipes for these items are controlled by removed_outputs in recipes.json.
+  "enabled": true,
+
+  // Effects removed from survival players.
+  "blocked_effects": [
+    "ars_nouveau:flight", "ars_nouveau:glide", "irons_spellbooks:angel_wings"
+  ],
+
+  // Blocks survival players cannot place.
+  "blocked_blocks": [
+    "bosses_of_mass_destruction:levitation_block"
+  ]
+}

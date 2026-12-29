@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "IWI",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "W": {
+      "item": "cobblecrown:copper_watering_can"
+    }
+  },
+  "result": {
+    "id": "cobblecrown:iron_watering_can",
+    "count": 1
+  }
+}

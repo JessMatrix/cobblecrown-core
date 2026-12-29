@@ -1,0 +1,80 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "cobblecrown:attuned_astral_relic"
+  },
+  "transitional_item": {
+    "id": "cobblecrown:incomplete_astral_core"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "id": "cobblecrown:astral_legendary_core"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "cobblecrown:incomplete_astral_core"
+        },
+        {
+          "type": "neoforge:single",
+          "fluid": "aeronautics:levitite_blend",
+          "amount": 1000
+        }
+      ],
+      "results": [
+        {
+          "id": "cobblecrown:incomplete_astral_core"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "cobblecrown:incomplete_astral_core"
+        },
+        {
+          "item": "simulated:gyroscopic_mechanism"
+        }
+      ],
+      "results": [
+        {
+          "id": "cobblecrown:incomplete_astral_core"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "cobblecrown:incomplete_astral_core"
+        },
+        {
+          "item": "cataclysm:void_core"
+        }
+      ],
+      "results": [
+        {
+          "id": "cobblecrown:incomplete_astral_core"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "cobblecrown:incomplete_astral_core"
+        }
+      ],
+      "results": [
+        {
+          "id": "cobblecrown:incomplete_astral_core"
+        }
+      ]
+    }
+  ]
+}

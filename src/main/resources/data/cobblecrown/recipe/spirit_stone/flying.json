@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "spirit_stone",
+  "pattern": [
+    " S ",
+    "SGS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "cobblecrown:flying_soul"
+    },
+    "G": {
+      "item": "cobblemon:flying_gem"
+    }
+  },
+  "result": {
+    "id": "cobblecrown:flying_spirit_stone",
+    "count": 1
+  }
+}

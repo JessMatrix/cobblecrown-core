@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:dusk_stone"
+    },
+    "A": {
+      "item": "minecraft:golden_carrot"
+    },
+    "C": {
+      "item": "cobblecrown:astral_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:ghost_gem"
+    },
+    "H": {
+      "item": "cobblemon:ghost_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:blood_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:shaderoot_carrot"
+  }
+}

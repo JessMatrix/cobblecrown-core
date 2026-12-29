@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "pattern": [
+    " L ",
+    "ACA",
+    "GMH"
+  ],
+  "key": {
+    "L": {
+      "item": "cobblemon:moon_stone"
+    },
+    "A": {
+      "item": "ars_nouveau:conjuration_essence"
+    },
+    "C": {
+      "item": "cobblecrown:astral_legendary_core"
+    },
+    "G": {
+      "item": "cobblemon:steel_gem"
+    },
+    "H": {
+      "item": "cobblemon:psychic_gem"
+    },
+    "M": {
+      "item": "irons_spellbooks:holy_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblecrown:wish_tag"
+  }
+}

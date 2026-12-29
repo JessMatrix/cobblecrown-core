@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "spirit_stone",
+  "pattern": [
+    " S ",
+    "SGS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "cobblecrown:fighting_soul"
+    },
+    "G": {
+      "item": "cobblemon:fighting_gem"
+    }
+  },
+  "result": {
+    "id": "cobblecrown:fighting_spirit_stone",
+    "count": 1
+  }
+}

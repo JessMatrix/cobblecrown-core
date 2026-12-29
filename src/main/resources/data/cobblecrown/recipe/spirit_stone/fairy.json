@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "spirit_stone",
+  "pattern": [
+    " S ",
+    "SGS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "cobblecrown:fairy_soul"
+    },
+    "G": {
+      "item": "cobblemon:fairy_gem"
+    }
+  },
+  "result": {
+    "id": "cobblecrown:fairy_spirit_stone",
+    "count": 1
+  }
+}

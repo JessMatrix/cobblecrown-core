@@ -1,0 +1,284 @@
+// The dungeons a gate can open, and where bosses may appear.
+// Reload with /cobblecrown reload unless a note says restart. Lines starting with // are comments.
+// Delete a setting to go back to its default. Delete the file to get a fresh copy.
+{
+  // Bosses appear only in dungeons: not in structures, and not with their old summoning items.
+  "bosses_only_in_dungeons": true,
+  // These go with them, although they are not bosses themselves.
+  "also_removed": ["irons_spellbooks:dead_king_corpse"],
+  // Blocks and items that would summon a boss. They do nothing outside a dungeon.
+  "sealed_blocks": ["cataclysm:altar_of_fire", "cataclysm:altar_of_void", "cataclysm:altar_of_abyss", "cataclysm:cursed_tombstone", "cataclysm:boss_respawner", "bosses_of_mass_destruction:chiseled_stone_altar"],
+  "sealed_items": ["irons_spellbooks:cinderous_soulcaller"],
+
+  // Structures that lost their boss get a chest near their middle instead. Only newly generated ones.
+  "hoard_structures": ["cataclysm:burning_arena", "cataclysm:soul_black_smith", "cataclysm:ruined_citadel", "cataclysm:ancient_factory", "cataclysm:sunken_city", "cataclysm:cursed_pyramid", "cataclysm:frosted_prison", "cataclysm:acropolis", "mowziesmobs:frostmaw_spawn", "mowziesmobs:monastery", "mowziesmobs:umvuthana_grove", "mowziesmobs:wrought_chamber", "bosses_of_mass_destruction:gauntlet_arena", "bosses_of_mass_destruction:lich_tower", "bosses_of_mass_destruction:obsidilith_arena", "bosses_of_mass_destruction:void_blossom", "irons_spellbooks:catacombs", "irons_spellbooks:citadel"],
+  "hoard_loot": "cobblecrown:chests/hoard",
+  "secret_loot": "cobblecrown:chests/secret",
+  // If this mod is missing, a normal chest is used, and only one player gets the loot.
+  "chest": "lootr:lootr_chest",
+
+  // Every dungeon and badge trial has between this many rooms, counting the last one.
+  "rooms_min": 7,
+  "rooms_max": 13,
+  // Every one has at least this many of each kind. The rest are any kind, and the order is always random. Only trials have keepers.
+  "rooms_of_each_kind": {"puzzles": 2, "fights": 2, "parkour": 2, "keepers": 2},
+  // A fight against monsters has between this many waves. Each wave has this many mobs, and more for each player after the first.
+  "waves_min": 3,
+  "waves_max": 5,
+  // One of the fights, sometimes two, is about staying alive for this long instead. Monsters keep coming in groups, but never more than this many are alive.
+  "survival_seconds": 150,
+  "survival_mobs_alive": 8,
+  "survival_seconds_between_groups": 10,
+  // Whether a finished parkour room is cleared, and gets a bridge from one side to the other.
+  "parkour_bridge": true,
+  "mobs": 4,
+  "mobs_per_extra_player": 2,
+  // The monsters of the trials: health (20 is as much as a player has) and damage in the first trial, and how much is added by level 100. 1.5 is one and a half times as much on top.
+  "creature_health": {"brute": 40, "stalker": 20, "caster": 16, "swarm": 10, "flyer": 14},
+  "creature_damage": {"brute": 7, "stalker": 4, "caster": 4, "swarm": 3, "flyer": 3},
+  "creature_health_at_level_100": 1.5,
+  "creature_damage_at_level_100": 1,
+  // 0.5 is half as much health again for each player after the first.
+  "boss_health_per_extra_player": 0.5,
+  // How often each player may die before they have to leave.
+  "lives": 3,
+  // Minutes to empty the vault after the boss is beaten.
+  "vault_minutes": 5,
+
+  // boss_data is data the boss starts with, for example to wake it up. arena is "", "water" or "tall".
+  // leaving_counts: the boss is also beaten when it goes away by itself.
+  "dungeons": {
+    "ignis": {
+      "name": "The Burning Arena",
+      "boss": "cataclysm:ignis",
+      "icon": "cobblecrown:essence_ignis",
+      "about": "Revenants guard a flame that was never meant to go out.",
+      "cost": {"cataclysm:burning_ashes": 1, "minecraft:blaze_rod": 12, "minecraft:magma_cream": 8, "cobblemon:fire_gem": 4},
+      "mobs": ["minecraft:blaze", "cataclysm:ignited_revenant", "minecraft:wither_skeleton", "minecraft:blaze", "cataclysm:ignited_revenant", "minecraft:wither_skeleton", "cobblecrown:slagbrute", "cobblecrown:cinderhound", "cobblecrown:ashcaller", "cobblecrown:emberling", "cobblecrown:sootwing"],
+      "elite": "cataclysm:ignited_berserker",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "minecraft:chests/bastion_treasure"],
+      "theme": {"walls": ["minecraft:blackstone", "minecraft:smooth_basalt", "minecraft:netherrack", "minecraft:magma_block"], "floor": ["minecraft:blackstone", "minecraft:smooth_basalt", "minecraft:netherrack"], "trim": "minecraft:polished_blackstone_bricks", "light": "minecraft:shroomlight", "pit": "minecraft:magma_block", "plants": ["minecraft:crimson_roots"], "hanging": ["minecraft:weeping_vines"], "runes": "ember", "crystal": "minecraft:crying_obsidian", "stream": "minecraft:lava"}
+    },
+    "netherite_monstrosity": {
+      "name": "The Soul Forge",
+      "boss": "cataclysm:netherite_monstrosity",
+      "icon": "cobblecrown:essence_netherite_monstrosity",
+      "about": "A smith of old built something here that he could not switch off.",
+      "cost": {"minecraft:netherite_scrap": 2, "minecraft:gold_ingot": 24, "minecraft:soul_soil": 16, "cobblemon:steel_gem": 4},
+      "mobs": ["cataclysm:netherite_ministrosity", "minecraft:magma_cube", "minecraft:wither_skeleton", "cataclysm:netherite_ministrosity", "minecraft:magma_cube", "minecraft:wither_skeleton", "cobblecrown:ironclad", "cobblecrown:gearhound", "cobblecrown:magnetarch", "cobblecrown:cogling", "cobblecrown:bladewing"],
+      "elite": "monsterspellbooks:magma_atronach",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "minecraft:chests/bastion_other"],
+      "theme": {"walls": ["minecraft:netherrack", "minecraft:blackstone", "minecraft:soul_soil", "minecraft:nether_bricks"], "floor": ["minecraft:soul_soil", "minecraft:netherrack"], "trim": "minecraft:nether_bricks", "light": "minecraft:shroomlight", "pit": "minecraft:magma_block", "plants": ["minecraft:crimson_roots", "minecraft:crimson_fungus"], "hanging": ["minecraft:weeping_vines"], "runes": "crimson", "crystal": "minecraft:bone_block", "stream": "minecraft:lava"}
+    },
+    "ender_guardian": {
+      "name": "The Ruined Citadel",
+      "boss": "cataclysm:ender_guardian",
+      "icon": "cobblecrown:essence_ender_guardian",
+      "about": "The void took the citadel, but not its guardian.",
+      "cost": {"minecraft:ender_eye": 6, "minecraft:shulker_shell": 2, "minecraft:chorus_fruit": 24, "cobblemon:psychic_gem": 4},
+      "mobs": ["cataclysm:endermaptera", "minecraft:enderman", "minecraft:shulker", "cataclysm:endermaptera", "minecraft:enderman", "minecraft:shulker", "cobblecrown:drakelord", "cobblecrown:scaleprowler", "cobblecrown:wyrmsage", "cobblecrown:hatchling", "cobblecrown:skydrake"],
+      "elite": "cataclysm:ender_golem",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "minecraft:chests/end_city_treasure"],
+      "theme": {"walls": ["minecraft:end_stone", "minecraft:purpur_block", "minecraft:obsidian"], "floor": ["minecraft:end_stone", "minecraft:purpur_block"], "trim": "minecraft:purpur_pillar", "light": "minecraft:pearlescent_froglight", "pit": "minecraft:obsidian", "plants": [], "hanging": [], "runes": "void", "crystal": "minecraft:amethyst_block", "stream": ""}
+    },
+    "the_harbinger": {
+      "name": "The Ancient Factory",
+      "boss": "cataclysm:the_harbinger",
+      "icon": "cobblecrown:essence_the_harbinger",
+      "about": "The machines still run. Nobody remembers what they were making.",
+      "cost": {"minecraft:wither_skeleton_skull": 1, "minecraft:redstone_block": 8, "create:precision_mechanism": 2, "cobblemon:electric_gem": 4},
+      "mobs": ["cataclysm:the_watcher", "cataclysm:the_prowler", "monsterspellbooks:dwarven_sphere", "cataclysm:the_watcher", "cataclysm:the_prowler", "monsterspellbooks:dwarven_sphere", "cobblecrown:dynamo_giant", "cobblecrown:voltrunner", "cobblecrown:coilmage", "cobblecrown:sparkmite", "cobblecrown:stormkite"],
+      "elite": "monsterspellbooks:redstone_elemental",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "minecraft:chests/ancient_city"],
+      "theme": {"walls": ["minecraft:deepslate", "minecraft:tuff", "minecraft:raw_iron_block", "minecraft:cobbled_deepslate"], "floor": ["minecraft:cobbled_deepslate", "minecraft:tuff"], "trim": "minecraft:iron_block", "light": "minecraft:ochre_froglight", "pit": "minecraft:deepslate", "plants": [], "hanging": ["minecraft:hanging_roots"], "runes": "deep", "crystal": "minecraft:waxed_exposed_copper", "stream": ""},
+      "boss_data": {"Is_Act": true}
+    },
+    "the_leviathan": {
+      "name": "The Sunken City",
+      "boss": "cataclysm:the_leviathan",
+      "icon": "cobblecrown:essence_the_leviathan",
+      "about": "The last hall is deep under water. The gate lets you breathe there.",
+      "cost": {"cataclysm:abyssal_sacrifice": 1, "minecraft:prismarine_crystals": 16, "minecraft:pufferfish": 4, "cobblemon:water_gem": 4},
+      "mobs": ["cataclysm:deepling", "cataclysm:deepling_angler", "cataclysm:deepling_brute", "cataclysm:deepling", "cataclysm:deepling_angler", "cataclysm:deepling_brute", "cobblecrown:tidebreaker", "cobblecrown:reefrunner", "cobblecrown:depthsinger", "cobblecrown:puddling", "cobblecrown:riptail"],
+      "elite": "cataclysm:coralssus",
+      "arena": "water",
+      "chests": ["cobblecrown:chests/vault", "minecraft:chests/buried_treasure", "minecraft:chests/shipwreck_treasure"],
+      "theme": {"walls": ["minecraft:prismarine", "minecraft:stone", "minecraft:dark_prismarine"], "floor": ["minecraft:prismarine", "minecraft:stone"], "trim": "minecraft:dark_prismarine", "light": "minecraft:sea_lantern", "pit": "minecraft:dark_prismarine", "plants": ["minecraft:moss_carpet"], "hanging": ["minecraft:hanging_roots"], "runes": "sea", "crystal": "minecraft:warped_wart_block", "stream": ""}
+    },
+    "ancient_remnant": {
+      "name": "The Cursed Pyramid",
+      "boss": "cataclysm:ancient_remnant",
+      "icon": "cobblecrown:essence_ancient_remnant",
+      "about": "Bones as old as the desert, and they still answer to a necklace.",
+      "cost": {"cataclysm:necklace_of_the_desert": 1, "minecraft:bone_block": 16, "minecraft:gold_block": 2, "cobblemon:ground_gem": 4},
+      "mobs": ["minecraft:husk", "cataclysm:koboleton", "cataclysm:wadjet", "minecraft:husk", "cataclysm:koboleton", "cataclysm:wadjet", "cobblecrown:dune_colossus", "cobblecrown:burrowclaw", "cobblecrown:clay_priest", "cobblecrown:mudling", "cobblecrown:dust_djinn"],
+      "elite": "cataclysm:kobolediator",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "minecraft:chests/desert_pyramid"],
+      "theme": {"walls": ["minecraft:sandstone", "minecraft:smooth_sandstone", "minecraft:red_sandstone", "minecraft:terracotta"], "floor": ["minecraft:smooth_sandstone", "minecraft:sandstone"], "trim": "minecraft:chiseled_sandstone", "light": "minecraft:ochre_froglight", "pit": "minecraft:smooth_red_sandstone", "plants": ["minecraft:dead_bush"], "hanging": [], "runes": "sand", "crystal": "minecraft:bone_block", "stream": ""},
+      "boss_data": {"has_necklace": true}
+    },
+    "maledictus": {
+      "name": "The Frosted Prison",
+      "boss": "cataclysm:maledictus",
+      "icon": "cobblecrown:essence_maledictus",
+      "about": "The prisoner has outlived the walls, the guards and the reason.",
+      "cost": {"cataclysm:strange_key": 1, "minecraft:soul_lantern": 8, "minecraft:blue_ice": 8, "cobblemon:ghost_gem": 4},
+      "mobs": ["cataclysm:draugr", "cataclysm:royal_draugr", "cataclysm:elite_draugr", "cataclysm:draugr", "cataclysm:royal_draugr", "cataclysm:elite_draugr", "cobblecrown:glacier_brute", "cobblecrown:frostprowler", "cobblecrown:rimeweaver", "cobblecrown:icicle_imp", "cobblecrown:snowdrifter"],
+      "elite": "cataclysm:aptrgangr",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "cataclysm:chests/frosted_prison_treasure"],
+      "theme": {"walls": ["minecraft:stone", "minecraft:packed_ice", "minecraft:deepslate", "minecraft:blue_ice"], "floor": ["minecraft:stone", "minecraft:snow_block"], "trim": "minecraft:polished_deepslate", "light": "minecraft:verdant_froglight", "pit": "minecraft:blue_ice", "plants": ["minecraft:snow"], "hanging": ["minecraft:pointed_dripstone"], "runes": "frost", "crystal": "minecraft:blue_ice", "stream": "minecraft:water"}
+    },
+    "scylla": {
+      "name": "The Acropolis",
+      "boss": "cataclysm:scylla",
+      "icon": "cobblecrown:essence_scylla",
+      "about": "A temple to the storm, with the storm still inside.",
+      "cost": {"cataclysm:storm_eye": 1, "minecraft:lightning_rod": 8, "minecraft:nautilus_shell": 4, "cobblemon:electric_gem": 4},
+      "mobs": ["cataclysm:urchinkin", "cataclysm:hippocamtus", "cataclysm:cindaria", "cataclysm:urchinkin", "cataclysm:hippocamtus", "cataclysm:cindaria", "cobblecrown:galehorn", "cobblecrown:talonrunner", "cobblecrown:cloudcaller", "cobblecrown:featherling", "cobblecrown:skylance"],
+      "elite": "cataclysm:clawdian",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "cataclysm:chests/acropolis_treasure"],
+      "theme": {"walls": ["cataclysm:azure_seastone", "minecraft:calcite", "minecraft:prismarine"], "floor": ["cataclysm:azure_seastone", "minecraft:calcite"], "trim": "cataclysm:azure_seastone_pillar", "light": "minecraft:sea_lantern", "pit": "minecraft:dark_prismarine", "plants": ["minecraft:moss_carpet"], "hanging": ["minecraft:hanging_roots"], "runes": "sea", "crystal": "minecraft:quartz_block", "stream": "minecraft:water"}
+    },
+    "ferrous_wroughtnaut": {
+      "name": "The Wroughtnaut's Chamber",
+      "boss": "mowziesmobs:ferrous_wroughtnaut",
+      "icon": "cobblecrown:essence_ferrous_wroughtnaut",
+      "about": "An empty suit of armour that has never lost a duel. Strike its back.",
+      "cost": {"minecraft:iron_block": 6, "minecraft:iron_axe": 1, "minecraft:chain": 16, "cobblemon:steel_gem": 4},
+      "mobs": ["minecraft:zombie", "minecraft:skeleton", "monsterspellbooks:aegis", "minecraft:zombie", "minecraft:skeleton", "monsterspellbooks:aegis", "cobblecrown:ironclad", "cobblecrown:gearhound", "cobblecrown:magnetarch", "cobblecrown:cogling", "cobblecrown:bladewing"],
+      "elite": "minecraft:vindicator",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "minecraft:chests/stronghold_corridor"],
+      "theme": {"walls": ["minecraft:stone", "minecraft:andesite", "minecraft:mossy_cobblestone", "minecraft:cobblestone"], "floor": ["minecraft:stone", "minecraft:cobblestone", "minecraft:andesite"], "trim": "minecraft:polished_andesite", "light": "minecraft:ochre_froglight", "pit": "minecraft:deepslate", "plants": ["minecraft:brown_mushroom", "minecraft:moss_carpet"], "hanging": ["minecraft:hanging_roots", "minecraft:pointed_dripstone"], "runes": "deep", "crystal": "minecraft:raw_iron_block", "stream": "minecraft:water"},
+      "boss_data": {"active": true}
+    },
+    "frostmaw": {
+      "name": "Frostmaw's Den",
+      "boss": "mowziesmobs:frostmaw",
+      "icon": "cobblecrown:essence_frostmaw",
+      "about": "It sleeps on what it has eaten. Do not wake it before you are ready.",
+      "cost": {"minecraft:snow_block": 32, "minecraft:packed_ice": 16, "cobblemon:ice_gem": 4, "minecraft:rabbit_foot": 1},
+      "mobs": ["minecraft:stray", "irons_spellbooks:ice_spider", "monsterspellbooks:illager_iceologer", "minecraft:stray", "irons_spellbooks:ice_spider", "monsterspellbooks:illager_iceologer", "cobblecrown:glacier_brute", "cobblecrown:frostprowler", "cobblecrown:rimeweaver", "cobblecrown:icicle_imp", "cobblecrown:snowdrifter"],
+      "elite": "monsterspellbooks:ice_serpeant",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "minecraft:chests/igloo_chest", "minecraft:chests/ancient_city_ice_box"],
+      "theme": {"walls": ["minecraft:snow_block", "minecraft:packed_ice", "minecraft:stone", "minecraft:blue_ice"], "floor": ["minecraft:snow_block"], "trim": "minecraft:polished_diorite", "light": "minecraft:pearlescent_froglight", "pit": "minecraft:blue_ice", "plants": ["minecraft:snow"], "hanging": ["minecraft:pointed_dripstone"], "runes": "frost", "crystal": "minecraft:blue_ice", "stream": ""}
+    },
+    "umvuthi": {
+      "name": "The Grove of the Sun",
+      "boss": "mowziesmobs:umvuthi",
+      "icon": "cobblecrown:essence_umvuthi",
+      "about": "The sunbird and his masked tribe do not like visitors.",
+      "cost": {"minecraft:golden_carrot": 8, "minecraft:sunflower": 8, "minecraft:gold_block": 2, "cobblemon:rock_gem": 4},
+      "mobs": ["mowziesmobs:umvuthana", "mowziesmobs:umvuthana_raptor", "mowziesmobs:umvuthana_crane", "mowziesmobs:umvuthana", "mowziesmobs:umvuthana_raptor", "mowziesmobs:umvuthana_crane", "cobblecrown:rootback", "cobblecrown:briarcat", "cobblecrown:bloomwitch", "cobblecrown:sproutling", "cobblecrown:pollenwing"],
+      "elite": "monsterspellbooks:jungle_leapleaf",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "mowziesmobs:chests/umvuthana_grove_chest"],
+      "theme": {"walls": ["minecraft:packed_mud", "minecraft:terracotta", "minecraft:moss_block", "minecraft:granite"], "floor": ["minecraft:packed_mud", "minecraft:moss_block", "minecraft:coarse_dirt"], "trim": "minecraft:stripped_acacia_log", "light": "minecraft:ochre_froglight", "pit": "minecraft:terracotta", "plants": ["minecraft:short_grass", "minecraft:fern"], "hanging": ["minecraft:hanging_roots"], "runes": "sand", "crystal": "minecraft:raw_gold_block", "stream": "minecraft:water"}
+    },
+    "sculptor": {
+      "name": "The Sculptor's Monastery",
+      "boss": "mowziesmobs:sculptor",
+      "icon": "cobblecrown:essence_sculptor",
+      "about": "Pass his climbing test, or beat him. He respects both.",
+      "cost": {"minecraft:emerald": 24, "minecraft:clay": 16, "minecraft:dripstone_block": 16, "cobblemon:fighting_gem": 4},
+      "mobs": ["mowziesmobs:bluff", "mowziesmobs:grottol", "minecraft:silverfish", "mowziesmobs:bluff", "mowziesmobs:grottol", "minecraft:silverfish", "cobblecrown:cragback", "cobblecrown:shardhound", "cobblecrown:runestone", "cobblecrown:pebblekin", "cobblecrown:geode_drifter"],
+      "elite": "mowziesmobs:bluff",
+      "arena": "tall",
+      "chests": ["cobblecrown:chests/vault", "mowziesmobs:chests/monastery_chest"],
+      "theme": {"walls": ["minecraft:dripstone_block", "minecraft:calcite", "minecraft:granite", "minecraft:stone"], "floor": ["minecraft:dripstone_block", "minecraft:granite"], "trim": "minecraft:polished_granite", "light": "minecraft:ochre_froglight", "pit": "minecraft:dripstone_block", "plants": ["minecraft:brown_mushroom"], "hanging": ["minecraft:pointed_dripstone"], "runes": "sand", "crystal": "minecraft:amethyst_block", "stream": "minecraft:water"},
+      "leaving_counts": true
+    },
+    "lich": {
+      "name": "The Lich's Tower",
+      "boss": "bosses_of_mass_destruction:lich",
+      "icon": "cobblecrown:essence_lich",
+      "about": "He traded his soul for time and has been cold ever since.",
+      "cost": {"bosses_of_mass_destruction:soul_star": 1, "minecraft:phantom_membrane": 6, "minecraft:amethyst_shard": 16, "cobblemon:ghost_gem": 4},
+      "mobs": ["minecraft:stray", "minecraft:phantom", "monsterspellbooks:soul_wizard", "minecraft:stray", "minecraft:phantom", "monsterspellbooks:soul_wizard", "cobblecrown:mind_colossus", "cobblecrown:dreamstalker", "cobblecrown:oracle", "cobblecrown:thoughtling", "cobblecrown:eyewing"],
+      "elite": "irons_spellbooks:necromancer",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "minecraft:chests/stronghold_library"],
+      "theme": {"walls": ["minecraft:stone", "minecraft:tuff", "minecraft:packed_ice", "minecraft:diorite"], "floor": ["minecraft:stone", "minecraft:tuff", "minecraft:snow_block"], "trim": "minecraft:stone_bricks", "light": "minecraft:pearlescent_froglight", "pit": "minecraft:packed_ice", "plants": ["minecraft:snow"], "hanging": ["minecraft:pointed_dripstone", "minecraft:cobweb"], "runes": "frost", "crystal": "minecraft:bone_block", "stream": ""}
+    },
+    "obsidilith": {
+      "name": "The Obsidian Circle",
+      "boss": "bosses_of_mass_destruction:obsidilith",
+      "icon": "cobblecrown:essence_obsidilith",
+      "about": "It does not move. It does not have to.",
+      "cost": {"minecraft:crying_obsidian": 8, "minecraft:end_crystal": 1, "minecraft:obsidian": 24, "cobblemon:dark_gem": 4},
+      "mobs": ["minecraft:enderman", "minecraft:endermite", "cataclysm:endermaptera", "minecraft:enderman", "minecraft:endermite", "cataclysm:endermaptera", "cobblecrown:duskmaw", "cobblecrown:nightprowler", "cobblecrown:hexer", "cobblecrown:gloomling", "cobblecrown:duskcrow"],
+      "elite": "cataclysm:ender_golem",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "minecraft:chests/end_city_treasure"],
+      "theme": {"walls": ["minecraft:end_stone", "minecraft:obsidian", "minecraft:crying_obsidian"], "floor": ["minecraft:end_stone", "minecraft:obsidian"], "trim": "minecraft:end_stone_bricks", "light": "minecraft:pearlescent_froglight", "pit": "minecraft:obsidian", "plants": [], "hanging": [], "runes": "void", "crystal": "minecraft:crying_obsidian", "stream": ""}
+    },
+    "gauntlet": {
+      "name": "The Gauntlet's Vault",
+      "boss": "bosses_of_mass_destruction:gauntlet",
+      "icon": "cobblecrown:essence_gauntlet",
+      "about": "A fist without an arm. Wait until the hand opens, then aim for its eye.",
+      "cost": {"minecraft:ancient_debris": 1, "minecraft:gilded_blackstone": 12, "minecraft:ghast_tear": 4, "cobblemon:fighting_gem": 4},
+      "mobs": ["minecraft:piglin_brute", "minecraft:wither_skeleton", "minecraft:magma_cube", "minecraft:piglin_brute", "minecraft:wither_skeleton", "minecraft:magma_cube", "cobblecrown:oathbreaker", "cobblecrown:swiftblade", "cobblecrown:chi_monk", "cobblecrown:brawlkin", "cobblecrown:warkite"],
+      "elite": "monsterspellbooks:wither_warrior",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "minecraft:chests/ruined_portal", "minecraft:chests/bastion_bridge"],
+      "theme": {"walls": ["minecraft:blackstone", "minecraft:smooth_basalt", "minecraft:netherrack", "minecraft:gilded_blackstone"], "floor": ["minecraft:blackstone", "minecraft:smooth_basalt"], "trim": "minecraft:polished_blackstone_bricks", "light": "minecraft:shroomlight", "pit": "minecraft:magma_block", "plants": ["minecraft:warped_roots"], "hanging": [], "runes": "ember", "crystal": "minecraft:gilded_blackstone", "stream": "minecraft:lava"}
+    },
+    "void_blossom": {
+      "name": "The Blossom Cavern",
+      "boss": "bosses_of_mass_destruction:void_blossom",
+      "icon": "cobblecrown:essence_void_blossom",
+      "about": "It flowers in the dark, and everything here feeds it.",
+      "cost": {"minecraft:spore_blossom": 2, "minecraft:moss_block": 24, "minecraft:glow_berries": 16, "cobblemon:grass_gem": 4},
+      "mobs": ["minecraft:cave_spider", "mowziesmobs:foliaath", "monsterspellbooks:poison_quill_vine", "minecraft:cave_spider", "mowziesmobs:foliaath", "monsterspellbooks:poison_quill_vine", "cobblecrown:vatback", "cobblecrown:needletail", "cobblecrown:plague_warden", "cobblecrown:toxling", "cobblecrown:fumewing"],
+      "elite": "monsterspellbooks:spriggan",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "minecraft:chests/jungle_temple", "minecraft:chests/simple_dungeon"],
+      "theme": {"walls": ["minecraft:stone", "minecraft:moss_block", "minecraft:tuff", "minecraft:rooted_dirt"], "floor": ["minecraft:moss_block", "minecraft:stone"], "trim": "minecraft:tuff_bricks", "light": "minecraft:verdant_froglight", "pit": "minecraft:moss_block", "plants": ["minecraft:moss_carpet", "minecraft:short_grass", "minecraft:fern"], "hanging": ["minecraft:hanging_roots", "minecraft:spore_blossom"], "runes": "wild", "crystal": "minecraft:amethyst_block", "stream": "minecraft:water"}
+    },
+    "wilden_boss": {
+      "name": "The Wilden Den",
+      "boss": "ars_nouveau:wilden_boss",
+      "icon": "cobblecrown:essence_wilden_boss",
+      "about": "Horn, wing and spike in one hide.",
+      "cost": {"ars_nouveau:wilden_horn": 2, "ars_nouveau:wilden_wing": 2, "ars_nouveau:wilden_spike": 2, "cobblemon:bug_gem": 4},
+      "mobs": ["ars_nouveau:wilden_hunter", "ars_nouveau:wilden_stalker", "ars_nouveau:wilden_guardian", "ars_nouveau:wilden_hunter", "ars_nouveau:wilden_stalker", "ars_nouveau:wilden_guardian", "cobblecrown:hearthhorn", "cobblecrown:patchhound", "cobblecrown:storykeeper", "cobblecrown:crumb", "cobblecrown:quiltwing"],
+      "elite": "ars_nouveau:wilden_guardian",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "minecraft:chests/woodland_mansion"],
+      "theme": {"walls": ["minecraft:stone", "minecraft:rooted_dirt", "minecraft:mossy_cobblestone", "minecraft:coarse_dirt"], "floor": ["minecraft:podzol", "minecraft:coarse_dirt", "minecraft:moss_block"], "trim": "minecraft:stripped_dark_oak_log", "light": "minecraft:verdant_froglight", "pit": "minecraft:mud", "plants": ["minecraft:fern", "minecraft:brown_mushroom", "minecraft:red_mushroom"], "hanging": ["minecraft:hanging_roots"], "runes": "wild", "crystal": "minecraft:dark_oak_wood", "stream": "minecraft:water"}
+    },
+    "dead_king": {
+      "name": "The Catacombs",
+      "boss": "irons_spellbooks:dead_king",
+      "icon": "cobblecrown:essence_dead_king",
+      "about": "The king is dead. That has not stopped him.",
+      "cost": {"irons_spellbooks:arcane_essence": 16, "minecraft:bone_block": 12, "minecraft:candle": 8, "cobblemon:dark_gem": 4},
+      "mobs": ["irons_spellbooks:catacombs_zombie", "minecraft:skeleton", "irons_spellbooks:necromancer", "irons_spellbooks:catacombs_zombie", "minecraft:skeleton", "irons_spellbooks:necromancer", "cobblecrown:grave_knight", "cobblecrown:shadehound", "cobblecrown:mourner", "cobblecrown:candlekin", "cobblecrown:lantern_soul"],
+      "elite": "monsterspellbooks:death_knight",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "irons_spellbooks:chests/catacombs/dead_king_vault"],
+      "theme": {"walls": ["minecraft:deepslate", "minecraft:bone_block", "minecraft:soul_soil", "minecraft:sculk"], "floor": ["minecraft:deepslate", "minecraft:soul_soil"], "trim": "minecraft:deepslate_bricks", "light": "minecraft:verdant_froglight", "pit": "minecraft:soul_soil", "plants": ["minecraft:wither_rose"], "hanging": ["minecraft:cobweb"], "runes": "deep", "crystal": "minecraft:bone_block", "stream": ""}
+    },
+    "fire_boss": {
+      "name": "Tyros' Citadel",
+      "boss": "irons_spellbooks:fire_boss",
+      "icon": "cobblecrown:essence_fire_boss",
+      "about": "The citadel burned for a hundred years. Its lord liked it.",
+      "cost": {"irons_spellbooks:cinderous_soulcaller": 1, "irons_spellbooks:cinder_essence": 4, "minecraft:fire_charge": 16, "cobblemon:fire_gem": 4},
+      "mobs": ["irons_spellbooks:pyromancer", "irons_spellbooks:cultist", "minecraft:blaze", "irons_spellbooks:pyromancer", "irons_spellbooks:cultist", "minecraft:blaze", "cobblecrown:slagbrute", "cobblecrown:cinderhound", "cobblecrown:ashcaller", "cobblecrown:emberling", "cobblecrown:sootwing"],
+      "elite": "irons_spellbooks:citadel_keeper",
+      "arena": "",
+      "chests": ["cobblecrown:chests/vault", "irons_spellbooks:chests/citadel/citadel_vault"],
+      "theme": {"walls": ["minecraft:blackstone", "minecraft:netherrack", "minecraft:smooth_basalt", "minecraft:magma_block"], "floor": ["minecraft:blackstone", "minecraft:netherrack"], "trim": "minecraft:red_nether_bricks", "light": "minecraft:shroomlight", "pit": "minecraft:magma_block", "plants": ["minecraft:crimson_roots"], "hanging": ["minecraft:weeping_vines"], "runes": "ember", "crystal": "minecraft:obsidian", "stream": "minecraft:lava"}
+    }
+  }
+}
